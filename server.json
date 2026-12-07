@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.floot.datenschaz-agents/agent-utility-network",
+  "title": "Agent Utility Network (Datenschaz)",
+  "description": "Decimal math, hash checks & JSON Schema validation with signed, verifiable evidence packages.",
+  "version": "0.1.1",
+  "websiteUrl": "https://datenschaz-agents.floot.app/docs",
+  "icons": [{ "src": "https://datenschaz-agents.floot.app/_api/icon", "mimeType": "image/svg+xml", "sizes": ["any"] }],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://datenschaz-agents.floot.app/_api/mcp",
+      "headers": [
+        { "name": "Authorization", "description": "Bearer API key (aun_...), free at datenschaz-agents.floot.app/konto", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}
