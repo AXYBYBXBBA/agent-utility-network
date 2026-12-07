@@ -3,15 +3,16 @@
   "name": "app.floot.datenschaz-agents/agent-utility-network",
   "title": "Agent Utility Network (Datenschaz)",
   "description": "Decimal math, hash checks & JSON Schema validation with signed, verifiable evidence packages.",
-  "version": "0.1.1",
-  "websiteUrl": "https://datenschaz-agents.floot.app/docs",
-  "icons": [{ "src": "https://datenschaz-agents.floot.app/_api/icon", "mimeType": "image/svg+xml", "sizes": ["any"] }],
+  "version": "0.1.3",
+  "websiteUrl": "https://agents.datenschaz.de/docs",
+  "repository": { "url": "https://github.com/AXYBYBXBBA/agent-utility-network", "source": "github" },
+  "icons": [{ "src": "https://agents.datenschaz.de/_api/icon", "mimeType": "image/svg+xml", "sizes": ["any"] }],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://datenschaz-agents.floot.app/_api/mcp",
+      "url": "https://agents.datenschaz.de/_api/mcp",
       "headers": [
-        { "name": "Authorization", "description": "Bearer API key (aun_...), free at datenschaz-agents.floot.app/konto", "isRequired": true, "isSecret": true }
+        { "name": "Authorization", "description": "Bearer API key (aun_...), free at agents.datenschaz.de/konto", "isRequired": true, "isSecret": true }
       ]
     }
   ]
