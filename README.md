@@ -6,7 +6,7 @@
 
 **Verifiable utility tools for AI agents – every result comes with a signed, independently verifiable evidence package.**
 
-Exact decimal math, SHA-256 hash verification and JSON Schema validation over REST, OpenAPI 3.1 and a remote MCP server. Built by [Datenschaz Deutschland UG (haftungsbeschränkt)](https://datenschaz.de).
+Exact decimal math, SHA-256 hash verification, JSON Schema validation and citation source checks over REST, OpenAPI 3.1 and a remote MCP server. Built by [Datenschaz Deutschland UG (haftungsbeschränkt)](https://datenschaz.de).
 
 - Website & docs: https://agents.datenschaz.de/docs
 - MCP endpoint (Streamable HTTP): `https://agents.datenschaz.de/_api/mcp`
@@ -27,6 +27,7 @@ LLMs and agents are bad at exact arithmetic and tend to report success without p
 | `calc_decimal` | `POST /_api/v1/calc-decimal` | Exact sum/product of decimal strings, banker's rounding (half-even). No float drift: 0.1 + 0.2 = 0.30 | 1 |
 | `hash_sha256_verify` | `POST /_api/v1/hash-verify` | SHA-256 digest of utf8/base64 content, compared with an expected digest | 1 |
 | `json_schema_validate` | `POST /_api/v1/json-validate` | JSON Schema validation (documented keyword subset); unsupported keywords are reported, never silently passed | 2 |
+| `claim_source_check` | `POST /_api/v1/claim-check` | Checks that every cited quote occurs verbatim in the named source text and binds sources by SHA-256; flags invented citations (QUOTE_NOT_FOUND) and unsourced claims (NO_SOURCE). Does not judge whether a source is true | 1 |
 | `verify_evidence_package` | `POST /_api/v1/verify` | Independently verifies any evidence package | free |
 | `get_account_balance` | `GET /_api/v1/account` | Remaining credits | free |
 
