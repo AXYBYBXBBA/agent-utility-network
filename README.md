@@ -1,6 +1,6 @@
-<p align="center"><img src="icon.png" width="96" alt="Agent Utility Network icon"></p>
+<p align="center"><img src="icon.png" width="96" alt="Datenschaz Agent Utility Network icon"></p>
 
-# Agent Utility Network
+# Datenschaz Agent Utility Network
 
 [![mcptry](https://mcptry.com/badge/app.floot.datenschaz-agents/agent-utility-network)](https://mcptry.com/servers/app.floot.datenschaz-agents/agent-utility-network)
 
@@ -95,4 +95,4 @@ No key, nothing uploaded: [SHA-256 calculator](https://agents.datenschaz.de/tool
 
 Operator: Datenschaz Deutschland UG (haftungsbeschränkt), Brunckstraße 10a, 67346 Speyer, Germany · [Imprint](https://agents.datenschaz.de/impressum) · [Terms (B2B)](https://agents.datenschaz.de/agb)
 
-Documentation and examples in this repository: MIT License (see `LICENSE`).
+Code examples (`mcp.json`, `quickstart.py`, `quickstart.mjs`): MIT License. All other content, including this README, the icon and names: © Datenschaz Deutschland UG (haftungsbeschränkt), all rights reserved. Details in `LICENSE`.

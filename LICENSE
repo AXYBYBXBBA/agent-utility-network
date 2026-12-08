@@ -1,24 +1,48 @@
-MIT License
+Copyright (c) 2026 Datenschaz Deutschland UG (haftungsbeschränkt), Speyer, Germany.
 
-Copyright (c) 2026 Datenschaz Deutschland UG (haftungsbeschränkt)
+This repository contains two kinds of material under different terms.
 
-This license applies to the documentation and examples in this repository only.
-It does not grant any rights to the hosted Agent Utility Network service or its source code.
+1. CODE EXAMPLES – MIT License
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+   The following files are licensed under the MIT License below:
+   - mcp.json
+   - quickstart.py
+   - quickstart.mjs
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   MIT License
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of these files (the "Software"), to deal in the Software without restriction,
+   including without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to permit
+   persons to whom the Software is furnished to do so, subject to the following
+   conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. EVERYTHING ELSE – ALL RIGHTS RESERVED
+
+   All other content of this repository – in particular README.md and other
+   documentation texts, descriptions, server.json, icon.png and any logos or
+   names – is protected by copyright and, where applicable, other rights.
+   All rights reserved. No licence is granted for copying, modifying or
+   redistributing it, except:
+   - reading it and linking to it;
+   - quoting short excerpts with attribution, as permitted by law;
+   - using it unchanged to connect to and use the hosted service.
+
+   "Datenschaz", "DBEO" and "EOM" are designations of Datenschaz Deutschland UG
+   (haftungsbeschränkt) or its founder. Nothing here grants any right to use them.
+
+The hosted service itself (agents.datenschaz.de) is provided under its own
+terms of service: https://agents.datenschaz.de/agb
+Its source code is not part of this repository and is not licensed.

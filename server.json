@@ -1,18 +1,34 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.floot.datenschaz-agents/agent-utility-network",
-  "title": "Agent Utility Network (Datenschaz)",
+  "title": "Datenschaz Agent Utility Network",
   "description": "Decimal math, hash & citation checks, JSON Schema validation – signed, verifiable evidence packages.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "websiteUrl": "https://agents.datenschaz.de/docs",
-  "repository": { "url": "https://github.com/AXYBYBXBBA/agent-utility-network", "source": "github" },
-  "icons": [{ "src": "https://agents.datenschaz.de/_api/icon", "mimeType": "image/svg+xml", "sizes": ["any"] }],
+  "repository": {
+    "url": "https://github.com/AXYBYBXBBA/agent-utility-network",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://agents.datenschaz.de/_api/icon",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://agents.datenschaz.de/_api/mcp",
       "headers": [
-        { "name": "Authorization", "description": "Bearer API key (aun_...), free at agents.datenschaz.de/konto", "isRequired": true, "isSecret": true }
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (aun_...), free at agents.datenschaz.de/konto",
+          "isRequired": true,
+          "isSecret": true
+        }
       ]
     }
   ]
