@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aun-verify"
+version = "0.1.0"
+description = "Offline verifier for AUN-EP evidence packages (Datenschaz Agent Utility Network). Ed25519, canonical JSON, independent recomputation. No required dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Datenschaz Deutschland UG (haftungsbeschränkt)" }]
+requires-python = ">=3.9"
+keywords = ["evidence", "verification", "ed25519", "ai-agents", "mcp", "audit", "provenance"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Security :: Cryptography"]
+
+[project.optional-dependencies]
+fast = ["cryptography>=41"]
+
+[project.scripts]
+aun-verify = "aun_verify.__main__:main"
+
+[project.urls]
+Specification = "https://agents.datenschaz.de/spec/aun-ep-0.1.md"
+Source = "https://github.com/AXYBYBXBBA/agent-utility-network/tree/main/verifier/python"
+
+[tool.setuptools]
+packages = ["aun_verify"]

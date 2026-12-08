@@ -1,0 +1,16 @@
+{
+  "name": "aun-verify",
+  "version": "0.1.0",
+  "description": "Offline verifier for AUN-EP evidence packages (Datenschaz Agent Utility Network). Ed25519, canonical JSON, independent recomputation. Zero dependencies.",
+  "type": "module",
+  "exports": "./src/index.mjs",
+  "bin": { "aun-verify": "bin/aun-verify.mjs" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/run-vectors.mjs" },
+  "keywords": ["evidence", "verification", "ed25519", "ai-agents", "mcp", "audit", "provenance"],
+  "license": "MIT",
+  "author": "Datenschaz Deutschland UG (haftungsbeschränkt)",
+  "homepage": "https://agents.datenschaz.de/spec/aun-ep-0.1.md",
+  "repository": { "type": "git", "url": "git+https://github.com/AXYBYBXBBA/agent-utility-network.git", "directory": "verifier/js" }
+}
