@@ -70,6 +70,25 @@ claude mcp add --transport http agent-utility-network https://agents.datenschaz.
 }
 ```
 
+## Agent frameworks
+
+These frameworks connect over MCP, with copy-paste setup in [integrations.md](https://agents.datenschaz.de/integrations.md):
+
+- LangChain/LangGraph (`langchain-mcp-adapters`)
+- OpenAI Agents SDK (`MCPServerStreamableHttp`)
+- CrewAI (`MCPServerAdapter`)
+- n8n (MCP Client Tool node)
+
+## Share the proof
+
+Every result carries three things:
+
+- `evidence.share_url`: a public check page at `https://agents.datenschaz.de/v/<sha256>`, no account needed.
+- `evidence.badge_url`: an SVG badge.
+- `evidence.share_markdown`: the badge, linked to that page.
+
+Put the link into reports, invoices and agent answers, so the recipient does not have to trust the agent.
+
 ## REST quickstart
 
 ```bash
