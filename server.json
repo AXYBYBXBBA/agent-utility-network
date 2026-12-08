@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.floot.datenschaz-agents/agent-utility-network",
   "title": "Datenschaz Agent Utility Network",
-  "description": "Decimal math, hash & citation checks, JSON Schema validation – signed, verifiable evidence packages.",
-  "version": "0.1.5",
+  "description": "Signed, verifiable agent results: exact math, hash & citation checks, readback. Try free, no key.",
+  "version": "0.1.6",
   "websiteUrl": "https://agents.datenschaz.de/docs",
   "repository": {
     "url": "https://github.com/AXYBYBXBBA/agent-utility-network",
@@ -25,8 +25,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer API key (aun_...), free at agents.datenschaz.de/konto",
-          "isRequired": true,
+          "description": "Optional. calc_decimal, hash_sha256_verify, claim_source_check work without a key (10/day). Bearer API key (aun_...) for all 12 tools: free at agents.datenschaz.de/konto",
+          "isRequired": false,
           "isSecret": true
         }
       ]
