@@ -16,7 +16,21 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 - Official MCP Registry: `app.floot.datenschaz-agents/agent-utility-network`
 - Free API key (200 trial credits, business customers): https://agents.datenschaz.de/konto
 
-> This repository contains documentation, the registry entry and examples. The hosted service itself is operated by Datenschaz Deutschland UG; its source code is not published here.
+> This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted service itself is operated by Datenschaz Deutschland UG; its execution engine is not published here.
+
+## Verify without trusting us
+
+You do not need our verify endpoint to check our evidence:
+
+- [`verifier/`](verifier): offline verifiers in **JavaScript and Python**. They are MIT-licensed and have no required dependencies.
+- [`spec/aun-ep-0.1.md`](spec/aun-ep-0.1.md): the format and verification procedure (CC BY 4.0).
+- [`spec/keys.md`](spec/keys.md): key fingerprints, rotation and revocation.
+- [`test-vectors/`](test-vectors): 19 packages (valid, tampered, false success claim, invented citation, revoked key …) with their expected decisions. Both verifiers and the hosted endpoint pass all of them.
+- [`trust-anchors.datenschaz.json`](trust-anchors.datenschaz.json): a pinned copy of our public keys. Compare it with the live endpoint.
+
+```bash
+node verifier/js/bin/aun-verify.mjs package.json --anchors trust-anchors.datenschaz.json
+```
 
 ## Why
 
@@ -80,7 +94,7 @@ More: [`quickstart.py`](quickstart.py) (Python), [`quickstart.mjs`](quickstart.m
 
 - A **signature** proves origin and integrity of the package, **not** that the result is correct for your purpose.
 - A **hash match** proves byte identity, **not** authorship or truth.
-- The executor's `SUCCESS` is **REPORTED** until the verifier independently recomputes it. Deterministic results (decimal math, hashing) are recomputed; JSON Schema validation is currently reported as `Correctness=UNKNOWN` → `ESCALATED`.
+- The executor's `SUCCESS` is **REPORTED** until the verifier independently recomputes it. Deterministic results (decimal math, hashing, citation checks) are recomputed; JSON Schema validation is currently reported as `Correctness=UNKNOWN` → `ESCALATED`.
 - Unknown stays unknown. Details: https://agents.datenschaz.de/evidenz
 
 ## Privacy
@@ -95,4 +109,4 @@ No key, nothing uploaded: [SHA-256 calculator](https://agents.datenschaz.de/tool
 
 Operator: Datenschaz Deutschland UG (haftungsbeschränkt), Brunckstraße 10a, 67346 Speyer, Germany · [Imprint](https://agents.datenschaz.de/impressum) · [Terms (B2B)](https://agents.datenschaz.de/agb)
 
-Code examples (`mcp.json`, `quickstart.py`, `quickstart.mjs`): MIT License. All other content, including this README, the icon and names: © Datenschaz Deutschland UG (haftungsbeschränkt), all rights reserved. Details in `LICENSE`.
+Code examples, `verifier/`, `test-vectors/` and `trust-anchors.datenschaz.json`: MIT License. `spec/`: CC BY 4.0. All other content, including this README, the icon and names: © Datenschaz Deutschland UG (haftungsbeschränkt), all rights reserved. Details in `LICENSE`.

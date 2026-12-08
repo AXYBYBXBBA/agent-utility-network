@@ -1,13 +1,15 @@
 Copyright (c) 2026 Datenschaz Deutschland UG (haftungsbeschränkt), Speyer, Germany.
 
-This repository contains two kinds of material under different terms.
+This repository contains three kinds of material under different terms.
 
-1. CODE EXAMPLES – MIT License
+1. CODE, VERIFIER AND TEST DATA – MIT License
 
    The following files are licensed under the MIT License below:
    - mcp.json
    - quickstart.py
    - quickstart.mjs
+   - everything in the folders verifier/ and test-vectors/
+   - trust-anchors.datenschaz.json
 
    MIT License
 
@@ -29,7 +31,14 @@ This repository contains two kinds of material under different terms.
    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
    SOFTWARE.
 
-2. EVERYTHING ELSE – ALL RIGHTS RESERVED
+2. SPECIFICATION – Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+   The texts in the folder spec/ may be shared and adapted, including
+   commercially, with attribution to Datenschaz Deutschland UG
+   (haftungsbeschränkt) and a link to https://agents.datenschaz.de/spec/.
+   Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+3. EVERYTHING ELSE – ALL RIGHTS RESERVED
 
    All other content of this repository – in particular README.md and other
    documentation texts, descriptions, server.json, icon.png and any logos or
@@ -41,8 +50,11 @@ This repository contains two kinds of material under different terms.
    - using it unchanged to connect to and use the hosted service.
 
    "Datenschaz", "DBEO" and "EOM" are designations of Datenschaz Deutschland UG
-   (haftungsbeschränkt) or its founder. Nothing here grants any right to use them.
+   (haftungsbeschränkt) or its founder. None of the licences above grants any
+   right to use them, and an implementation of the specification must not
+   present itself as provided or endorsed by Datenschaz.
 
 The hosted service itself (agents.datenschaz.de) is provided under its own
 terms of service: https://agents.datenschaz.de/agb
-Its source code is not part of this repository and is not licensed.
+Its source code – including the execution engine – is not part of this
+repository and is not licensed.
