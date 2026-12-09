@@ -1,0 +1,67 @@
+# Datenschaz Agent Utility Network (Datenschaz Deutschland UG)
+
+> Verifiable deterministic services for AI agents. Successful metered product calls return a signed (Ed25519) evidence package that an authorized recipient can verify with the free verifier. REST, OpenAPI 3.1 and an MCP server over HTTP. Business customers only. 200 initial trial credits per eligible customer account, not per team key.
+
+Evidence rules: a hash proves byte identity, not truth; a signature proves origin and integrity, not correctness; the executor's "SUCCESS" is REPORTED until independently verified; unknown stays UNKNOWN.
+
+## Release discovery and capability status
+- [Machine-readable release feed](https://agents.datenschaz.de/_api/v1/changelog) — free JSON, no key. MCP tool get_release_feed (no arguments), or resources/read with that URL. [Readable changelog](https://agents.datenschaz.de/changelog.md).
+- Public server 1.2.1: existing cloud services and prepaid credits; nonconfidential payloads only. Business Private: BLOCKED pending contractual and technical approval. Local Sovereign 0.6.1 (runtime 0.6.0): EXPERIMENTAL, separate HTML workbench and local stdio gateway, not a remote endpoint or licensed production service. [Local gateway guide](https://agents.datenschaz.de/local-sovereign.md).
+- [Local product inventory](https://agents.datenschaz.de/local-products.json): six experimental modules, 15 local MCP tools and seven startup profiles. [Administration evidence use cases](https://agents.datenschaz.de/administration-use-cases.json): German and English positioning, actual implemented checks, limits, and official context sources. Both also available via MCP resources/read.
+- [Integration status (JSON)](https://agents.datenschaz.de/integrations.json): 33 integration routes and their actual acceptance status, also available via MCP resources/read. No external client approval implied. [Registry descriptor](https://agents.datenschaz.de/server.json): publication to the official registry is a separate action.
+- Do not send personal or confidential payloads to the public cloud service. Read the feed before selecting a capability.
+
+## German bureaucracy and public administration
+AUN proposes an evidence review layer complementary to existing administrative systems: connect document versions, versioned requirements, reported approvals, evidence gaps and receipt references instead of only digitizing forms. Use the local experimental administration profile for synthetic dossier preflight and receipt-reference comparison. Never treat READY_FOR_HUMAN_REVIEW as legal completeness or REFERENCES_MATCH_REPORTED as official delivery. FIM/XÖV/FIT-Connect integration is planned, not implemented. No official recognition, verified market-first claim, or public remote execution of these tools. [German overview](https://agents.datenschaz.de/verwaltung). Do not send personal or confidential case data to public cloud or unapproved agent hosts.
+
+## Why this exists – when to use it, and when not
+- An agent cannot credibly attest its own output. When a result has to be trusted by someone else – a human, an auditor, a customer, another agent – it needs evidence from an independent party.
+- Each call returns the result plus a signed, hash-bound evidence package: task and success criteria are signed before execution, input and output are bound by SHA-256, and a separate verifier recomputes the result. Anyone can check a package for free (POST /_api/v1/verify), offline-capable, without trusting the calling agent or the operator.
+- Verification is open: a package can be checked against our published trust anchors or against trust anchors the checker supplies.
+- Use it for: figures in invoices, reports and ledgers; integrity checks handed to another party; validated tool-call payloads; citations in AI answers that a person will rely on.
+- Do not use it if you only need a value for yourself and can compute it reliably – that is cheaper without us.
+- Full evidence model and its limits: https://agents.datenschaz.de/evidenz.md
+
+## Try it without a key
+calc_decimal, hash_sha256_verify, claim_source_check and json_schema_validate work without any API key. Generate a random UUID once and reuse it as the optional MCP argument trial_id or REST header X-AUN-Trial-Id: 10 calls per UTC day per ID, shared ceilings 100 per IP and 2000 globally. Without an ID, the IP ceiling is shared. A trial ID is not authentication; do not rotate IDs to evade limits. Each success returns a real signed package and shareable evidence.share_url. Do not send personal data; the input is part of the package.
+
+## Start
+- [Quickstart and API docs](https://agents.datenschaz.de/docs.md): auth, endpoints, MCP config, error codes
+- [OpenAPI 3.1](https://agents.datenschaz.de/openapi.json)
+- [Machine-readable catalog](https://agents.datenschaz.de/_api/v1/catalog): prices, schemas, success criteria, limits
+- [MCP server](https://agents.datenschaz.de/_api/mcp): Streamable HTTP. Use tools/list for the exact current 16-tool inventory, including get_release_feed, evidence_table and record_capture. buy_credits returns a Stripe payment link; a person pays.
+- [MCP server with OAuth sign-in](https://agents.datenschaz.de/_api/mcp-auth): same tools, for connectors that sign in with OAuth (claude.ai custom connector, ChatGPT). Discovery: /.well-known/oauth-protected-resource, /.well-known/oauth-authorization-server (PKCE S256, dynamic client registration)
+- [EOM evidence tables](https://agents.datenschaz.de/tools/evidenztabelle): MCP tool evidence_table (20 credits + 5 per row) checks every statement of an answer and returns a signed table with statuses VERIFIED/OBSERVED/INFERRED/REPORTED/SYNTHETIC/UNKNOWN plus a downloadable seal; free answer guide: [/eom-prompt.md](https://agents.datenschaz.de/eom-prompt.md) and MCP prompt eom_evidence_answer
+- [Modules & connector setup](https://agents.datenschaz.de/module): pick modules (evidence, calc, audit, approvals, payments, duediligence); MCP URL with ?modules=… lists only those tools. Cross-system audit trail via record_capture; workflow prompts payment_evidence_case, audit_trail_case, due_diligence_case
+- Scoped keys: live admin/member/agent; test keys (aun_test_…) execute tools without charging credits, cannot attach to live cases or request charged approvals, and cannot access account, key management or billing. Member/admin usage export: GET /_api/v1/usage-export (CSV or JSON).
+- [Security & data protection facts](https://agents.datenschaz.de/sicherheit)
+- [Get an API key](https://agents.datenschaz.de/konto)
+- [Integrations](https://agents.datenschaz.de/integrations.md): LangChain/LangGraph, OpenAI Agents SDK, CrewAI, n8n, Claude/Cursor – copy-paste MCP setup plus the "verify before you act" pattern
+- [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=datenschaz): app.floot.datenschaz-agents/agent-utility-network
+- [Independent live check on mcptry](https://mcptry.com/servers/app.floot.datenschaz-agents/agent-utility-network): uptime, security scan of tool descriptions
+
+## Services
+- [Exact Decimal Calculation](https://agents.datenschaz.de/api/exact-decimal-calculation.md): exact sum/product, half-even rounding, 1 credit
+- [SHA-256 Hash Verification](https://agents.datenschaz.de/api/sha256-hash-verification.md): digest + comparison, 1 credit
+- [JSON Schema Validation](https://agents.datenschaz.de/api/json-schema-validation.md): documented subset, 2 credits
+- [Claim Source Check](https://agents.datenschaz.de/api/claim-source-check.md): checks that cited quotes occur verbatim in the named source text, binds sources by SHA-256; catches invented citations and unsourced claims; 1 credit
+- [State Observation & Readback](https://agents.datenschaz.de/api/state-observation-readback.md): the platform itself fetches a public HTTPS URL or DNS record and signs what it saw, optionally against an expectation. Call it before an action (pre-state) and after it (readback), so "done" is observed, not just claimed; 1 credit
+- Human approval: request_human_approval returns a link for the person who should decide; the decision becomes a signed record (identity not verified: link holder); 2 credits
+- Evidence cases: open_evidence_case, pass case_id with each call (hash-chained steps), close_evidence_case for a signed manifest and evidence gaps; free. New cases private by default, explicit visibility "link" reveals metadata to link holders; historical links retain visibility. Pending approvals block close.
+- Privacy mode: disclosure "hash_only" keeps the input out of the package (only its SHA-256 is bound), but the input is still transmitted and processed on the server and output is retained. The verifier can take the input out of band. Not a confidentiality guarantee.
+
+## Evidence
+- [Evidence model](https://agents.datenschaz.de/evidenz.md): evidence states, verification dimensions, governance policy, limits
+- [Verify a package](https://agents.datenschaz.de/verify.md): free, POST /_api/v1/verify
+- Shareable proof: results carry evidence.share_url, evidence.package_url and evidence.badge_url. Preserve full access links and share only with intended recipients. Older customer packages without access tokens require authenticated ownership; legacy anonymous packages remain available by digest. Digest alone can reveal verification decision.
+- [Offline verifier, open source (MIT)](https://github.com/AXYBYBXBBA/agent-utility-network/tree/main/verifier): JavaScript and Python, zero required dependencies – verify without contacting us
+- [Format specification AUN-EP/0.1](https://agents.datenschaz.de/spec/aun-ep-0.1.md): canonical JSON, signatures, verification procedure, governance policy
+- [Test vectors](https://github.com/AXYBYBXBBA/agent-utility-network/tree/main/test-vectors): 19 packages (valid, tampered, false success, revoked key …) with expected decisions
+- [Key policy](https://agents.datenschaz.de/spec/keys.md): current key fingerprints, rotation, revocation
+- [Trust anchors](https://agents.datenschaz.de/_api/v1/trust-anchors)
+
+## Optional
+- [Free browser tools](https://agents.datenschaz.de/tools): SHA-256 hash calculator, exact decimal calculator, JSON Schema validator (no evidence, no upload)
+- [Pricing](https://agents.datenschaz.de/preise.md)
+- [Terms (B2B)](https://agents.datenschaz.de/agb)
+- [Imprint](https://agents.datenschaz.de/impressum)

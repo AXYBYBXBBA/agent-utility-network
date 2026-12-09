@@ -1,0 +1,42 @@
+# Datenschaz Agent Utility Network — release history
+
+Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelog. MCP: get_release_feed with no arguments, or resources/read for the same URL. Free; no key on the public endpoint. Publisher release information, not an independently signed attestation.
+
+## Public 1.2.1 — 2026-12-09
+- New integration status JSON and MCP resource: 33 integration routes, distinguish templates, tested local cores and planned integrations.
+- Corrected local distribution metadata (0.6.1, runtime 0.6.0 unchanged); registry descriptor provided separately from official registry publication.
+- Documented external API case endpoint and removed unused development payment helper. Existing scoped API authentication and prices unchanged.
+
+## Public 1.2.0 — 2026-12-09
+- New REST/MCP release discovery and profile boundaries.
+- Machine-readable catalog, OpenAPI and server card aligned with the running tool inventory, scoped keys, private cases, pricing and replay/retention limits.
+- Local product discovery and administrative use-case resources added. Local tools are not executable on the public server.
+- No change to existing credit pricing, evidence format or confidential processing permissions.
+
+## Public 1.1.0 — 2026-12-09
+- Restricted customer database connection; 9 RLS tables, 21 policies.
+- Scoped live API keys: admin/member/agent. Test keys execution-only.
+- New cases private by default; historical visibility retained.
+- Atomic metered executions, replay guard and signed case verification.
+- Synthetic API acceptance and migration passed; no blanket confidential-data release.
+
+## Local Sovereign 0.6.1 — experimental distribution patch
+- Integration inventory corrected to 15 tools and seven startup profiles; 68 regression tests repeated. Runtime remains 0.6.0-experimental. No external host acceptance or confidential-data release.
+
+## Local Sovereign 0.6 — experimental
+- Administration Evidence: versioned caller-supplied checklist preflight and receipt reference comparison; 15 local tools, seven profiles, six modules. 68 automated Linux/Node.js tests passed; Windows and real MCP-host acceptance open.
+- [Product inventory](/local-products.json) · [Administration use cases](/administration-use-cases.json). No official integration or legal completeness/receipt validation.
+
+## Local Sovereign 0.5 — experimental
+- Five product modules, enforced startup tool profiles, recomputable product receipts, minimal signature proof and encrypted export.
+
+## Local Sovereign 0.4 — experimental
+- CSV reconciliation, integration center and configuration templates.
+
+## Local Sovereign 0.3 — experimental
+- Workbench, compact browser widgets, six local stdio MCP tools, evidence explorer, manual folder snapshots, JSON inspector and state comparison.
+- Automated package tests: 28 passed (Linux/Node.js; synthetic DOM and real stdio subprocess). Windows/real MCP host acceptance outstanding.
+- Not hosted as a remote service. No confidential data approval, no licensed production distribution. [Guide](/local-sovereign.md).
+
+## Business Private
+BLOCKED for confidential payloads. Scope gate prototype tested in isolation; contract, transfer, security and integration gates outstanding. No production activation.

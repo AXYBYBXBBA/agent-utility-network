@@ -1,29 +1,37 @@
-"""Agent Utility Network – exact decimal sum with a verifiable evidence package.
-
-Usage:  AUN_API_KEY=aun_... python quickstart.py
-Requires only the Python standard library.
+"""AUN Public: synthetic decimal sum and free verification.
+Python standard library only. Without a key: quota-limited trial.
+Set AUN_API_KEY to use account credits. No personal or confidential data.
 """
 import json
 import os
 import urllib.request
+from urllib.parse import urlsplit
 
-BASE = "https://datenschaz-agents.floot.app"
-KEY = os.environ["AUN_API_KEY"]
+BASE = "https://agents.datenschaz.de"
+KEY = os.environ.get("AUN_API_KEY")
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
 
-def call(method: str, path: str, body=None, auth=True):
-    req = urllib.request.Request(BASE + path, method=method, data=json.dumps(body).encode() if body is not None else None)
+opener = urllib.request.build_opener(NoRedirect())
+
+def call(method, url, body=None, auth=False):
+    parsed = urlsplit(url)
+    if parsed.scheme != "https" or parsed.netloc != "agents.datenschaz.de":
+        raise ValueError("Unexpected AUN origin")
+    req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body is not None else None)
     req.add_header("Content-Type", "application/json")
-    if auth:
-        req.add_header("Authorization", f"Bearer {KEY}")
-    with urllib.request.urlopen(req) as r:
-        return json.load(r)
+    if auth and KEY:
+        req.add_header("Authorization", "Bearer " + KEY)
+    with opener.open(req, timeout=30) as response:
+        return json.load(response)
 
-
-result = call("POST", "/_api/v1/calc-decimal", {"input": {"op": "sum", "values": ["0.1", "0.2"], "scale": 2}})
-print("result:", result["output"]["result"])  # 0.30
-
-sha = result["evidence"]["package_sha256"]
-package = call("GET", f"/_api/v1/evidence?sha256={sha}", auth=False)
-report = call("POST", "/_api/v1/verify", {"package": package}, auth=False)
-print("verifier decision:", report["governance"]["decision"])  # ACCEPTED
+result = call("POST", BASE + "/_api/v1/calc-decimal",
+              {"input": {"op": "sum", "values": ["0.1", "0.2"], "scale": 2}}, auth=True)
+print("result:", result["output"]["result"])
+package = call("GET", result["evidence"]["package_url"])
+report = call("POST", BASE + "/_api/v1/verify", {"package": package})
+print("verifier decision:", report["governance"]["decision"])
+if result["output"]["result"] != "0.30" or report["governance"]["decision"] != "ACCEPTED":
+    raise SystemExit(1)

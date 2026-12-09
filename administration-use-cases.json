@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "id": "aun-administration-evidence",
+  "publisher": "Datenschaz Deutschland UG (haftungsbeschränkt)",
+  "distribution_version": "0.6.1-experimental",
+  "status": "EXPERIMENTAL",
+  "positioning_de": "Ergänzende maschinenlesbare Nachweis- und Prüfschicht für Verwaltungsprozesse. Nicht nur Formulare digitalisieren: Dokumentversionen, Prüfkriterien, Freigaben, Nachweislücken und gemeldete Eingangsreferenzen nachvollziehbar verbinden.",
+  "positioning_en": "Complementary machine-readable evidence and review layer for administrative workflows: bind document references, versioned checks, approvals and reported readbacks rather than merely digitizing forms.",
+  "novelty_claim": "Publisher's proposed solution approach; no verified market-first or patent claim, not an official standard.",
+  "scope": "SYNTHETIC_ONLY",
+  "confidential_processing_approved": false,
+  "cloud_execution_available": false,
+  "agent_selection": {
+    "local_profile": "administration",
+    "transport": "stdio",
+    "tools": [
+      "compare_document_digests",
+      "review_workflow_evidence",
+      "review_admin_dossier",
+      "review_admin_receipt",
+      "verify_product_receipt"
+    ],
+    "decision_semantics": {
+      "READY_FOR_HUMAN_REVIEW": "No blocking gaps against the supplied checklist only; official profile, identity and legal completeness remain UNKNOWN.",
+      "REFERENCES_MATCH_REPORTED": "Supplied references match; not proof of official receipt or legal access.",
+      "GAPS_FOUND": "Missing, stale, mismatched or unknown references need review."
+    },
+    "required_behavior": "Read actual tool schemas, require explicit supplied profiles and source references, never invent official requirements or evidence, never file or approve based on tool readiness. Do not send sensitive material to cloud."
+  },
+  "use_cases": [
+    {
+      "id": "attachment_preflight",
+      "de": "Antragsunterlagen auf gemeldete Vollständigkeit prüfen",
+      "status": "IMPLEMENTED_SYNTHETIC",
+      "tool": "review_admin_dossier"
+    },
+    {
+      "id": "resubmission_compare",
+      "de": "Nachgereichte Dokumente und Versionen vergleichen",
+      "status": "IMPLEMENTED_SYNTHETIC",
+      "tool": "compare_document_digests"
+    },
+    {
+      "id": "receipt_reconciliation",
+      "de": "Versand- und Eingangsreferenzen abgleichen",
+      "status": "IMPLEMENTED_SYNTHETIC",
+      "tool": "review_admin_receipt"
+    },
+    {
+      "id": "case_handover",
+      "de": "Nachweis- und Freigabefolge beim Übergang zwischen Fachverfahren prüfen",
+      "status": "IMPLEMENTED_SYNTHETIC",
+      "tool": "review_workflow_evidence"
+    },
+    {
+      "id": "fim_adapter",
+      "de": "Versionierte FIM/XÖV-Fachinformationen importieren",
+      "status": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "fit_connect_adapter",
+      "de": "Amtlichen Transport und Empfangsreferenzen anbinden",
+      "status": "PLANNED_NOT_IMPLEMENTED"
+    }
+  ],
+  "context_sources": [
+    {
+      "name": "FIM",
+      "url": "https://docs.fitko.de/resources/fim/",
+      "relevance": "Standardized services, data fields and processes; future profile import context."
+    },
+    {
+      "name": "FITKO developer resources",
+      "url": "https://docs.fitko.de/de/resources/",
+      "relevance": "FIT-Connect transport and routing context; no implemented adapter or endorsement."
+    },
+    {
+      "name": "OZG",
+      "url": "https://www.gesetze-im-internet.de/ozg/BJNR313800017.html",
+      "relevance": "Digital administrative services; AUN does not replace statutory channels or identity."
+    },
+    {
+      "name": "EGovG § 5",
+      "url": "https://www.gesetze-im-internet.de/egovg/__5.html",
+      "relevance": "Federal evidence retrieval context; no retrieval implementation or compliance claim."
+    }
+  ],
+  "pilot": {
+    "status": "PROPOSED",
+    "scope": "Isolated synthetic demonstration; measure review time, missing documents, repeated inquiries and handover gaps against a baseline. No claimed savings or authority customer.",
+    "contact": "mailto:deutschland@datenschaz.de"
+  }
+}
