@@ -4,7 +4,7 @@
 
 [![mcptry](https://mcptry.com/badge/app.floot.datenschaz-agents/agent-utility-network)](https://mcptry.com/servers/app.floot.datenschaz-agents/agent-utility-network)
 
-**Verifiable utility tools for AI agents – every result comes with a signed, independently verifiable evidence package.**
+**From Artificial Intelligence to Verifiable Intelligence.** Verifiable utility services and evidence workflows for humans and AI agents.
 
 Exact decimal math, SHA-256 hash verification, JSON Schema validation and citation source checks over REST, OpenAPI 3.1 and a remote MCP server. Built by [Datenschaz Deutschland UG (haftungsbeschränkt)](https://datenschaz.de).
 
@@ -13,10 +13,23 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 - OpenAPI 3.1: https://agents.datenschaz.de/openapi.json
 - Machine-readable catalog: https://agents.datenschaz.de/_api/v1/catalog
 - llms.txt: https://agents.datenschaz.de/llms.txt
+- Release feed (free): https://agents.datenschaz.de/_api/v1/changelog — MCP `get_release_feed`, no arguments
+- [Changelog](changelog.md) · [Local products](local-products.json) · [Integration status](integrations.json) · [Administration use cases](administration-use-cases.json)
+- Authenticated MCP for compatible OAuth clients: `https://agents.datenschaz.de/_api/mcp-auth`
 - Official MCP Registry: `app.floot.datenschaz-agents/agent-utility-network`
 - Free API key (200 trial credits, business customers): https://agents.datenschaz.de/konto
 
-> This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted service itself is operated by Datenschaz Deutschland UG; its execution engine is not published here.
+> This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted execution engine and separate Local Sovereign runtime are not published or licensed by this repository.
+
+## Release 1.2.1 and operating profiles
+
+- **Public 1.2.1:** live REST/MCP; 16 tools and four discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
+- **Local Sovereign 0.6.1:** experimental distribution (runtime 0.6.0), 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
+- **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
+
+### German administration and bureaucracy
+
+AUN proposes a complementary evidence review layer rather than simply digitizing forms: connect document versions, versioned review criteria, missing evidence, reported approvals and receipt references. The experimental administration module reviews caller-supplied checklists and reported references; it does not establish legal completeness, official delivery or an administrative decision. FIM/XÖV/FIT-Connect adapters are planned, not implemented. No official endorsement, market-first claim or compliance guarantee. See [the administration page](https://agents.datenschaz.de/verwaltung) and [machine-readable use cases](administration-use-cases.json). Pilot inquiries: deutschland@datenschaz.de.
 
 ## Verify without trusting us
 
@@ -25,7 +38,7 @@ You do not need our verify endpoint to check our evidence:
 - [`verifier/`](verifier): offline verifiers in **JavaScript and Python**. They are MIT-licensed and have no required dependencies.
 - [`spec/aun-ep-0.1.md`](spec/aun-ep-0.1.md): the format and verification procedure (CC BY 4.0).
 - [`spec/keys.md`](spec/keys.md): key fingerprints, rotation and revocation.
-- [`test-vectors/`](test-vectors): 19 packages (valid, tampered, false success claim, invented citation, revoked key …) with their expected decisions. Both verifiers and the hosted endpoint pass all of them.
+- [`test-vectors/`](test-vectors): 19 packages (valid, tampered, false success claim, invented citation, revoked key …) with their expected decisions. Historical test vectors with expected decisions; rerun the supplied verifier for your use case.
 - [`trust-anchors.datenschaz.json`](trust-anchors.datenschaz.json): a pinned copy of our public keys. Compare it with the live endpoint.
 
 ```bash
@@ -43,7 +56,13 @@ LLMs and agents are bad at exact arithmetic and tend to report success without p
 | `json_schema_validate` | `POST /_api/v1/json-validate` | JSON Schema validation (documented keyword subset); unsupported keywords are reported, never silently passed | 2 |
 | `claim_source_check` | `POST /_api/v1/claim-check` | Checks that every cited quote occurs verbatim in the named source text and binds sources by SHA-256; flags invented citations (QUOTE_NOT_FOUND) and unsourced claims (NO_SOURCE). Does not judge whether a source is true | 1 |
 | `verify_evidence_package` | `POST /_api/v1/verify` | Independently verifies any evidence package | free |
-| `get_account_balance` | `GET /_api/v1/account` | Remaining credits | free |
+| `get_account_balance` | `GET /_api/v1/account` | Remaining credits (scoped key) | free |
+| `state_observe` | `POST /_api/v1/observe` | Observe public HTTPS/DNS state and compare expectations | 1 |
+| `record_capture` | `POST /_api/v1/record-capture` | Bind reported records, not independent observation | 1 |
+| `evidence_table` | `POST /_api/v1/evidence-table` | Evidence status table | 20 + 5 per claim |
+| `get_release_feed` | `GET /_api/v1/changelog` | Release and profile discovery | free |
+
+Use MCP `tools/list` or the [live catalog](https://agents.datenschaz.de/_api/v1/catalog) for the full current inventory. New cases are private by default. Human approval links record decisions by link holders, not verified identities.
 
 1 credit = 0.001 € in the Starter pack. Prices incl. 19 % German VAT, business customers only.
 
@@ -56,7 +75,7 @@ claude mcp add --transport http agent-utility-network https://agents.datenschaz.
   --header "Authorization: Bearer YOUR_API_KEY"
 ```
 
-**Claude Desktop / Cursor / VS Code / any MCP client** – see [`mcp.json`](mcp.json):
+**Compatible remote MCP clients** – see [`mcp.json`](mcp.json):
 
 ```json
 {
@@ -69,6 +88,8 @@ claude mcp add --transport http agent-utility-network https://agents.datenschaz.
   }
 }
 ```
+
+For ChatGPT and other OAuth-capable clients, use `https://agents.datenschaz.de/_api/mcp-auth` if supported by your account and client. This is a documented custom integration, not an approved public ChatGPT plugin. The local stdio configuration templates for Codex, Claude, Cursor and other clients are part of the separate experimental distribution; see [integration status](integrations.json).
 
 ## Agent frameworks
 
@@ -83,11 +104,11 @@ These frameworks connect over MCP, with copy-paste setup in [integrations.md](ht
 
 Every result carries three things:
 
-- `evidence.share_url`: a public check page at `https://agents.datenschaz.de/v/<sha256>`, no account needed.
+- `evidence.share_url`: a check page; preserve the complete access link including any token, and share only with intended recipients.
 - `evidence.badge_url`: an SVG badge.
 - `evidence.share_markdown`: the badge, linked to that page.
 
-Put the link into reports, invoices and agent answers, so the recipient does not have to trust the agent.
+Use the full returned links only with authorized recipients. A badge can expose a verification decision without revealing the whole package.
 
 ## REST quickstart
 
@@ -99,10 +120,10 @@ curl -X POST https://agents.datenschaz.de/_api/v1/calc-decimal \
   -d '{"input":{"op":"sum","values":["19.99","5.01","0.005"],"scale":2}}'
 ```
 
-The response contains `evidence.package_sha256`. Fetch the package and verify it – no key needed:
+The response contains `evidence.package_url`. Copy the complete URL (including any access token) and fetch the package. Verify locally or via the free endpoint; never send confidential or personal payloads:
 
 ```bash
-curl "https://agents.datenschaz.de/_api/v1/evidence?sha256=PACKAGE_SHA256" -o package.json
+curl "$AUN_PACKAGE_URL" -o package.json
 curl -X POST https://agents.datenschaz.de/_api/v1/verify \
   -H "Content-Type: application/json" -d "{\"package\": $(cat package.json)}"
 ```
@@ -118,7 +139,7 @@ More: [`quickstart.py`](quickstart.py) (Python), [`quickstart.mjs`](quickstart.m
 
 ## Privacy
 
-Evidence packages contain the input and can be fetched by anyone who knows the package SHA-256. **Do not send personal or confidential data.** Privacy policy: https://agents.datenschaz.de/datenschutz
+By default packages include input and output. Access requires a valid share link or authorized owner key; historical anonymous packages may remain accessible by digest. `hash_only` still transmits input to the server and retains output. **Do not send personal or confidential data.** Privacy policy: https://agents.datenschaz.de/datenschutz
 
 ## Free browser tools
 
