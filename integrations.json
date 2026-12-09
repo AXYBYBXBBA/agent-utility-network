@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "distribution_version": "0.6.1-experimental",
+  "runtime_version": "0.6.0-experimental",
+  "date": "2026-12-09",
+  "scope": "Public discovery metadata only; separate experimental local package",
+  "all_external_connections_verified": false,
+  "confidential_processing_approved": false,
+  "integrations": [
+    {
+      "id": "chatgpt",
+      "status": "CUSTOM_MCP_SETUP_DOCUMENTED",
+      "scope": "Remote MCP or eligible Secure MCP Tunnel",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "openai_responses",
+      "status": "REQUEST_TEMPLATE",
+      "scope": "Remote MCP with explicit approvals",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "openai_plugin_directory",
+      "status": "DRAFT_NOT_SUBMITTED",
+      "scope": "Portable skill and manifest; MCP connection pending",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "openai_secure_tunnel",
+      "status": "DOCUMENTED_NOT_CONFIGURED",
+      "scope": "Private stdio/HTTP, host and RBAC required",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "codex",
+      "status": "CONFIG_GENERATOR_TESTED",
+      "scope": "Local stdio; no actual client acceptance",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "claude_code_desktop",
+      "status": "CONFIG_GENERATOR_TESTED",
+      "scope": "Local stdio; no actual client acceptance",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "cursor",
+      "status": "CONFIG_GENERATOR_TESTED",
+      "scope": "Local stdio; no actual client acceptance",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "gemini_cli",
+      "status": "CONFIG_GENERATOR_TESTED",
+      "scope": "Local stdio; no actual client acceptance",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "vscode_github_copilot",
+      "status": "CONFIG_GENERATOR_TESTED",
+      "scope": "Local stdio; no actual client acceptance",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "excel_erp_csv",
+      "status": "LOCAL_CORE_TESTED",
+      "scope": "Offline CSV reconciliation; no installed add-in",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "power_query",
+      "status": "QUERY_TEMPLATE",
+      "scope": "Read public catalog only",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "power_platform",
+      "status": "CONNECTOR_DRAFT",
+      "scope": "Swagger 2.0 read-only; import untested",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "copilot_studio",
+      "status": "MCP_ROUTE_DOCUMENTED",
+      "scope": "Remote MCP; no tenant access",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "google_sheets",
+      "status": "SCRIPT_TEMPLATE",
+      "scope": "Public catalog reader; no sheet access",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "n8n",
+      "status": "WORKFLOW_DRAFT",
+      "scope": "Inactive manual catalog GET; import untested",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "make_zapier_rest",
+      "status": "HTTP_ROUTE_DOCUMENTED",
+      "scope": "Manual public GET; no native connector",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "word",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "pdf",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "teams",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "sharepoint",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "outlook",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "google_drive_docs_gmail",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "slack",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "notion",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "jira",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "github_actions_ci",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "sap",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "datev",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "lexware",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "other_erp_crm",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "ollama_local_model",
+      "status": "PLANNED",
+      "scope": "Read-only adapter and use-case authorization required",
+      "external_acceptance": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "fim_xoev",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "scope": "Official profile import subject to source and authority review",
+      "external_acceptance": "UNKNOWN"
+    },
+    {
+      "id": "fit_connect",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "scope": "Official transport and receipt adapter subject to authorization and interface acceptance",
+      "external_acceptance": "UNKNOWN"
+    }
+  ],
+  "local_gateway_tool_count": 15,
+  "local_startup_profiles": {
+    "all-synthetic": [
+      "compare_document_digests",
+      "check_finance_total",
+      "review_build_evidence",
+      "review_agent_policy",
+      "review_workflow_evidence",
+      "review_admin_dossier",
+      "review_admin_receipt",
+      "verify_product_receipt",
+      "calc_decimal",
+      "hash_text",
+      "compare_json",
+      "verify_receipt",
+      "verify_proof",
+      "reconcile_csv",
+      "create_calculation_receipt"
+    ],
+    "document": [
+      "compare_document_digests",
+      "verify_product_receipt",
+      "hash_text",
+      "verify_receipt",
+      "verify_proof"
+    ],
+    "finance": [
+      "check_finance_total",
+      "verify_product_receipt",
+      "calc_decimal",
+      "verify_receipt",
+      "reconcile_csv",
+      "create_calculation_receipt"
+    ],
+    "devops": [
+      "review_build_evidence",
+      "verify_product_receipt",
+      "hash_text",
+      "compare_json"
+    ],
+    "governance": [
+      "review_agent_policy",
+      "review_workflow_evidence",
+      "verify_product_receipt"
+    ],
+    "workflow": [
+      "review_workflow_evidence",
+      "verify_product_receipt",
+      "compare_json"
+    ],
+    "administration": [
+      "compare_document_digests",
+      "review_workflow_evidence",
+      "review_admin_dossier",
+      "review_admin_receipt",
+      "verify_product_receipt"
+    ]
+  },
+  "public_mcp": "https://agents.datenschaz.de/_api/mcp",
+  "authenticated_mcp": "https://agents.datenschaz.de/_api/mcp-auth",
+  "documentation": "https://agents.datenschaz.de/integrations.md",
+  "product_catalog": "https://agents.datenschaz.de/local-products.json"
+}
