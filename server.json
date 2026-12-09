@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.floot.datenschaz-agents/agent-utility-network",
+  "description": "Verifiable agent evidence: math, integrity, sources, workflow and administrative review discovery.",
   "title": "Datenschaz Agent Utility Network",
-  "description": "Signed, verifiable agent results: exact math, hash & citation checks, readback. Try free, no key.",
-  "version": "0.1.6",
-  "websiteUrl": "https://agents.datenschaz.de/docs",
   "repository": {
     "url": "https://github.com/AXYBYBXBBA/agent-utility-network",
     "source": "github"
   },
+  "version": "1.2.1",
+  "websiteUrl": "https://agents.datenschaz.de/docs",
   "icons": [
     {
       "src": "https://agents.datenschaz.de/_api/icon",
@@ -25,9 +25,9 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. calc_decimal, hash_sha256_verify, claim_source_check work without a key (10/day). Bearer API key (aun_...) for all 12 tools: free at agents.datenschaz.de/konto",
-          "isRequired": false,
-          "isSecret": true
+          "description": "Optional bearer API key for public MCP. Four trial tools and free discovery/verification need no key; scoped key for other operations.",
+          "isSecret": true,
+          "isRequired": false
         }
       ]
     }
