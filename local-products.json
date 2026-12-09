@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "publisher": "Datenschaz Deutschland UG (haftungsbeschränkt)",
+  "local_distribution_version": "0.6.1-experimental",
+  "status": "EXPERIMENTAL",
+  "scope": "SYNTHETIC_ONLY",
+  "confidential_processing_approved": false,
+  "availability": "Separate experimental local package; pilot inquiry only. Not a cloud endpoint.",
+  "products": [
+    {
+      "id": "document_verify",
+      "name": "AUN Document Verify",
+      "profile": "document",
+      "tools": [
+        "compare_document_digests"
+      ],
+      "scope": "Local two-file SHA-256 comparison and supplied digest comparison.",
+      "limitations": "No semantic PDF/Word diff or source authenticity.",
+      "status": "EXPERIMENTAL",
+      "cloud_execution_available": false,
+      "confidential_processing_approved": false
+    },
+    {
+      "id": "finance_verify",
+      "name": "AUN Finance Verify",
+      "profile": "finance",
+      "tools": [
+        "check_finance_total",
+        "reconcile_csv"
+      ],
+      "scope": "Exact sum and CSV record reconciliation.",
+      "limitations": "No live ERP/DATEV connector or accounting certification.",
+      "status": "EXPERIMENTAL",
+      "cloud_execution_available": false,
+      "confidential_processing_approved": false
+    },
+    {
+      "id": "devops_evidence",
+      "name": "AUN DevOps Evidence",
+      "profile": "devops",
+      "tools": [
+        "review_build_evidence"
+      ],
+      "scope": "Review supplied artifact digests and test evidence references.",
+      "limitations": "No actual build, CI/CD connector or deployment observation.",
+      "status": "EXPERIMENTAL",
+      "cloud_execution_available": false,
+      "confidential_processing_approved": false
+    },
+    {
+      "id": "agent_governance",
+      "name": "AUN Agent Governance",
+      "profile": "governance",
+      "tools": [
+        "review_agent_policy"
+      ],
+      "scope": "Review supplied policy and enforce startup MCP tool allowlists.",
+      "limitations": "No trusted human identity, central registry or OS sandbox.",
+      "status": "EXPERIMENTAL",
+      "cloud_execution_available": false,
+      "confidential_processing_approved": false
+    },
+    {
+      "id": "workflow_evidence",
+      "name": "AUN Workflow Evidence",
+      "profile": "workflow",
+      "tools": [
+        "review_workflow_evidence"
+      ],
+      "scope": "Review supplied pre-state, approval, action and readback references.",
+      "limitations": "No external execution or independent verification of supplied references.",
+      "status": "EXPERIMENTAL",
+      "cloud_execution_available": false,
+      "confidential_processing_approved": false
+    },
+    {
+      "id": "administration_evidence",
+      "name": "AUN Administration Evidence",
+      "profile": "administration",
+      "tools": [
+        "review_admin_dossier",
+        "review_admin_receipt"
+      ],
+      "scope": "Versioned caller-supplied checklist preflight and reported submission/receipt reference comparison.",
+      "limitations": "No official FIM/XÖV/FIT-Connect integration, legal completeness, deadline or official delivery validation.",
+      "status": "EXPERIMENTAL",
+      "cloud_execution_available": false,
+      "confidential_processing_approved": false
+    }
+  ],
+  "gateway": {
+    "transport": "stdio",
+    "tool_count": 15,
+    "tools": [
+      "compare_document_digests",
+      "check_finance_total",
+      "review_build_evidence",
+      "review_agent_policy",
+      "review_workflow_evidence",
+      "review_admin_dossier",
+      "review_admin_receipt",
+      "verify_product_receipt",
+      "calc_decimal",
+      "hash_text",
+      "compare_json",
+      "verify_receipt",
+      "verify_proof",
+      "reconcile_csv",
+      "create_calculation_receipt"
+    ],
+    "startup_profiles": {
+      "all-synthetic": [
+        "compare_document_digests",
+        "check_finance_total",
+        "review_build_evidence",
+        "review_agent_policy",
+        "review_workflow_evidence",
+        "review_admin_dossier",
+        "review_admin_receipt",
+        "verify_product_receipt",
+        "calc_decimal",
+        "hash_text",
+        "compare_json",
+        "verify_receipt",
+        "verify_proof",
+        "reconcile_csv",
+        "create_calculation_receipt"
+      ],
+      "document": [
+        "compare_document_digests",
+        "verify_product_receipt",
+        "hash_text",
+        "verify_receipt",
+        "verify_proof"
+      ],
+      "finance": [
+        "check_finance_total",
+        "verify_product_receipt",
+        "calc_decimal",
+        "verify_receipt",
+        "reconcile_csv",
+        "create_calculation_receipt"
+      ],
+      "devops": [
+        "review_build_evidence",
+        "verify_product_receipt",
+        "hash_text",
+        "compare_json"
+      ],
+      "governance": [
+        "review_agent_policy",
+        "review_workflow_evidence",
+        "verify_product_receipt"
+      ],
+      "workflow": [
+        "review_workflow_evidence",
+        "verify_product_receipt",
+        "compare_json"
+      ],
+      "administration": [
+        "compare_document_digests",
+        "review_workflow_evidence",
+        "review_admin_dossier",
+        "review_admin_receipt",
+        "verify_product_receipt"
+      ]
+    },
+    "no_automatic_file_shell_network_access": true,
+    "host_may_transmit_inputs_outputs": true
+  },
+  "tests": {
+    "passed": 68,
+    "failed": 0,
+    "environment": "Linux / Node.js 22.16.0; real stdio child processes, shared browser source, synthetic DOM and cryptographic tests; Windows and real MCP host acceptance open"
+  },
+  "administration_use_cases": "https://agents.datenschaz.de/administration-use-cases.json",
+  "contact": "mailto:deutschland@datenschaz.de",
+  "evidence_note": "Publisher metadata; no independent certification, production license or confidential-data approval.",
+  "runtime_version": "0.6.0-experimental"
+}
