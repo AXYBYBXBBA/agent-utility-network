@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "aun-administration-evidence",
   "publisher": "Datenschaz Deutschland UG (haftungsbeschränkt)",
-  "distribution_version": "0.6.1-experimental",
+  "distribution_version": "0.7.1-experimental",
   "status": "EXPERIMENTAL",
   "positioning_de": "Ergänzende maschinenlesbare Nachweis- und Prüfschicht für Verwaltungsprozesse. Nicht nur Formulare digitalisieren: Dokumentversionen, Prüfkriterien, Freigaben, Nachweislücken und gemeldete Eingangsreferenzen nachvollziehbar verbinden.",
   "positioning_en": "Complementary machine-readable evidence and review layer for administrative workflows: bind document references, versioned checks, approvals and reported readbacks rather than merely digitizing forms.",
