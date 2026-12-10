@@ -4,7 +4,15 @@
 
 [![mcptry](https://mcptry.com/badge/app.floot.datenschaz-agents/agent-utility-network)](https://mcptry.com/servers/app.floot.datenschaz-agents/agent-utility-network)
 
-**From Artificial Intelligence to Verifiable Intelligence.** Verifiable utility services and evidence workflows for humans and AI agents.
+**DATENSCHAZ DEUTSCHLAND — Internet of Evidence**
+
+**Intelligence. Knowledge. Action. Evidence.**
+
+Don't replace existing intelligence. Make it verifiable.
+
+Powered by DBEO/EOM evidence principles.
+
+A complementary evidence infrastructure for existing agents, software and audit preparation. Supported successful operations return portable signed evidence with a separate verification path.
 
 Exact decimal math, SHA-256 hash verification, JSON Schema validation and citation source checks over REST, OpenAPI 3.1 and a remote MCP server. Built by [Datenschaz Deutschland UG (haftungsbeschränkt)](https://datenschaz.de).
 
@@ -34,7 +42,7 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 ## Release 1.2.4 and operating profiles
 
-- **Public 1.2.4:** REST/MCP; 16 tools and five discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
+- **Public 1.2.4:** REST/MCP; 16 tools and eight discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
 - **Local Sovereign 0.7.1:** experimental distribution (gateway runtime 0.6.0), manual encrypted Local Vault, offline acceptance helper, 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
 - **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
 
@@ -76,6 +84,16 @@ LLMs and agents are bad at exact arithmetic and tend to report success without p
 Use MCP `tools/list` or the [live catalog](https://agents.datenschaz.de/_api/v1/catalog) for the full current inventory. New cases are private by default. Human approval links record decisions by link holders, not verified identities.
 
 1 credit = 0.001 € in the Starter pack. Prices incl. 19 % German VAT, business customers only.
+
+## Project fit and audit starter kits
+
+Evaluate the incremental value for your existing project without transmitting project data. Five synthetic starter kits cover finance, document integrity, DevOps, AI source checks and local agent workflows. AUN supports technical audit preparation, not statutory audit opinions or certification. Founder reports ongoing IP protection work; filing and grant status are unverified.
+
+- [Project fit and evaluation criteria](product-profile.json)
+- [Audit starter kits](audit-starter-kits.json)
+- [Four keyless trial examples](trial-examples.json)
+- [Internet of Evidence manifest](internet-of-evidence.json)
+- [First Customer Program](https://agents.datenschaz.de/start#audit-starter-kits)
 
 ## Guided onboarding
 
