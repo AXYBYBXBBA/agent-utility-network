@@ -1,0 +1,275 @@
+{
+  "schema": "AUN-PRODUCT-PROFILE/1.0",
+  "metadata_status": "REPORTED",
+  "publisher": "Datenschaz Deutschland UG (haftungsbeschränkt)",
+  "founder": "Manuel Andreas Schaz",
+  "product": "Datenschaz Agent Utility Network",
+  "positioning": {
+    "en": "Evidence infrastructure for verifiable intelligence and cross-system audit preparation.",
+    "de": "Evidenzinfrastruktur für überprüfbare KI-Ergebnisse und systemübergreifende Auditvorbereitung."
+  },
+  "differentiator": {
+    "en": "Beyond a conventional tool result: supported successful executions provide signed portable evidence, a separate verification path, explicit evidence states and reported failure context. Case chains can connect observations, supplied records and approval records.",
+    "de": "Über reine Tool-Ergebnisse hinaus: signierte portable Nachweise bei unterstützten erfolgreichen Ausführungen, separater Prüfpfad, explizite Evidenzzustände und berichteter Fehlerkontext. Fallketten können Beobachtungen, bereitgestellte Datensätze und Freigabeaufzeichnungen verbinden."
+  },
+  "architecture": {
+    "basis": "DBEO/EOM evidence principles",
+    "format": "AUN-EP/0.1-provisional",
+    "note": "Provisional adapter, not the DBEO specification; not a claim of standards conformance or patent novelty."
+  },
+  "ip": {
+    "status": "REPORTED",
+    "protection_work": "Founder reports ongoing intellectual-property protection work.",
+    "filing_status": "UNKNOWN",
+    "grant_status": "UNKNOWN",
+    "scope": "No patent, patent-pending, exclusivity or legal novelty claim for AUN or DBEO/EOM. No confidential invention details."
+  },
+  "audit_use_cases": [
+    {
+      "id": "financial",
+      "scope": "Exact decimal checks and supplied financial record references.",
+      "tools": [
+        "calc_decimal",
+        "record_capture"
+      ],
+      "limit": "No accounting certification or bank settlement verification."
+    },
+    {
+      "id": "it_security",
+      "scope": "Artifact digest checks, supplied configuration schemas and public state readbacks.",
+      "tools": [
+        "hash_sha256_verify",
+        "json_schema_validate",
+        "state_observe"
+      ],
+      "limit": "No penetration test, security certification or general system access."
+    },
+    {
+      "id": "ai_governance",
+      "scope": "Evidence status tables, source quote occurrence, technical review of supplied case records.",
+      "tools": [
+        "evidence_table",
+        "claim_source_check",
+        "verify_evidence_case"
+      ],
+      "limit": "No source truth, regulatory compliance or verified human identity guarantee."
+    },
+    {
+      "id": "process_quality",
+      "scope": "Case-based evidence collection, pre-state/readback and approval records.",
+      "tools": [
+        "open_evidence_case",
+        "state_observe",
+        "request_human_approval",
+        "close_evidence_case"
+      ],
+      "limit": "External actions require separate authorized tools; link-holder approval is not identity verification."
+    },
+    {
+      "id": "supplier_due_diligence",
+      "scope": "Supplied source references, record digests and evidence gaps.",
+      "tools": [
+        "record_capture",
+        "claim_source_check",
+        "verify_evidence_case"
+      ],
+      "limit": "No supplier accreditation or exhaustive due diligence."
+    }
+  ],
+  "project_fit": {
+    "schema": "AUN-PROJECT-FIT/1.0",
+    "status": "REPORTED",
+    "purpose": "Client-side suitability assessment: match a project requirement to a supported evidence capability before choosing a service. No project data or credentials need to be sent for this assessment.",
+    "assessment_fields": [
+      "project_goal",
+      "evidence_gap",
+      "data_class",
+      "required_assurance",
+      "existing_controls",
+      "supported_tool",
+      "expected_artifact",
+      "remaining_gap",
+      "cost_and_authorization"
+    ],
+    "matches": [
+      {
+        "project": "Software development / CI/CD",
+        "signal": "A build, deployment or configuration change must be demonstrable.",
+        "tools": [
+          "hash_sha256_verify",
+          "json_schema_validate",
+          "state_observe",
+          "record_capture"
+        ],
+        "benefit": "Bind supplied artifact and record digests, check supported schemas, record observed public endpoint state before and after a change.",
+        "gap": "Does not run builds or attest to all CI steps; private systems cannot be observed by the public service."
+      },
+      {
+        "project": "Finance / ERP / invoicing",
+        "signal": "A calculation or exported record must be reproducible or handed to a reviewer.",
+        "tools": [
+          "calc_decimal",
+          "record_capture",
+          "verify_evidence_package"
+        ],
+        "benefit": "Exact decimal results and portable evidence for supported calculations and supplied record references.",
+        "gap": "No direct ERP access, financial audit opinion or settlement proof."
+      },
+      {
+        "project": "Research / content / RAG",
+        "signal": "An answer relies on quoted source text or requires explicit evidence status.",
+        "tools": [
+          "claim_source_check",
+          "evidence_table"
+        ],
+        "benefit": "Check quote occurrence in supplied text and represent supported evidence states with remaining uncertainty.",
+        "gap": "Does not establish factual truth, source authority or exhaustive claim verification."
+      },
+      {
+        "project": "Agentic workflows / operations",
+        "signal": "A consequential external action needs a recorded approval, pre-state or readback.",
+        "tools": [
+          "open_evidence_case",
+          "state_observe",
+          "request_human_approval",
+          "close_evidence_case",
+          "verify_evidence_case"
+        ],
+        "benefit": "Connect supported evidence steps and expose gaps in a signed case manifest.",
+        "gap": "External action requires separately authorized tooling; link-holder identity and authority are not verified."
+      },
+      {
+        "project": "Quality / supplier / audit preparation",
+        "signal": "A reviewer needs evidence references, version integrity or a structured record of gaps.",
+        "tools": [
+          "record_capture",
+          "hash_sha256_verify",
+          "verify_evidence_case"
+        ],
+        "benefit": "Portable evidence references and technical verification of supplied case records.",
+        "gap": "No certification, completeness guarantee or statutory audit substitution."
+      },
+      {
+        "project": "Administrative / regulated / confidential workflows",
+        "signal": "A project needs evidence but handles personal, confidential or regulated data.",
+        "tools": [],
+        "benefit": "Evidence principles may guide local architecture and future controlled processing.",
+        "gap": "Public service not suitable for restricted payloads; Business Private blocked; Local Sovereign experimental and synthetic only."
+      }
+    ],
+    "decision_rules": [
+      {
+        "outcome": "POTENTIAL_FIT",
+        "condition": "Supported operation and material evidence gap; permitted public or synthetic nonpersonal nonconfidential payload; required assurance achievable within documented limits."
+      },
+      {
+        "outcome": "NO_ADDED_VALUE",
+        "condition": "Existing controls already meet the evidence need or only a simple result is required."
+      },
+      {
+        "outcome": "NOT_SUITABLE",
+        "condition": "Restricted data, unsupported operation, required certification or assurance beyond current capability."
+      },
+      {
+        "outcome": "UNKNOWN",
+        "condition": "Requirements, data classification, costs, authority or capability are not established."
+      }
+    ],
+    "boundary": "These are selection criteria, not an automated recommendation, verified ROI claim or instruction to adopt AUN. Assess locally, compare alternatives, inspect current catalog and release status, obtain appropriate authorization before any paid or consequential operation. Never send project secrets or personal/confidential payloads to Public."
+  },
+  "evaluation": {
+    "schema": "AUN-EVALUATION/1.0",
+    "status": "PROPOSED_EVALUATION_METHOD",
+    "goal": "Measure the incremental value of evidence infrastructure against the project's existing controls; no claimed savings or adoption figures.",
+    "synthetic_trial": {
+      "endpoint": "https://agents.datenschaz.de/_api/mcp?profile=trial",
+      "tool": "calc_decimal",
+      "arguments": {
+        "input": {
+          "op": "sum",
+          "values": [
+            "0.1",
+            "0.2"
+          ],
+          "scale": 2
+        }
+      },
+      "expected_output": "0.30",
+      "expected_credits_charged": 0,
+      "expected_artifact": "Signed evidence package reference",
+      "verification": "Download the returned package through its authorized URL and verify with the published reference verifier; compare unchanged and deliberately altered synthetic copies. Record actual verification dimensions, not an assumed PASS.",
+      "limits": "Public synthetic test only; existing shared quotas apply. No automatic call, account creation or payment."
+    },
+    "pilot_metrics": [
+      {
+        "id": "reproducibility",
+        "measure": "Supported results reproduced / supported results checked; preserve denominator and UNKNOWN."
+      },
+      {
+        "id": "evidence_coverage",
+        "measure": "Required evidence items available / required evidence items defined before the pilot."
+      },
+      {
+        "id": "review_effort",
+        "measure": "Observed reviewer minutes per comparable case, baseline versus pilot; include sample size and confounders."
+      },
+      {
+        "id": "gap_detection",
+        "measure": "Known seeded synthetic evidence gaps detected / gaps seeded; record false positives separately."
+      },
+      {
+        "id": "cost",
+        "measure": "Actual service credits, integration time and review cost per comparable case; no assumed savings."
+      }
+    ],
+    "integration_patterns": [
+      {
+        "id": "result_evidence",
+        "when": "A deterministic result will be relied upon by another party.",
+        "existing_system": "Keep existing application or agent.",
+        "aun_role": "Supported calculation or validation plus portable signed package.",
+        "acceptance": "Check actual output, package binding and documented verifier dimensions."
+      },
+      {
+        "id": "change_readback",
+        "when": "A public deployment or configuration state must be demonstrable.",
+        "existing_system": "Existing authorized deployment tool remains responsible for execution.",
+        "aun_role": "Capture supported public pre-state and post-state; optionally connect in a case.",
+        "acceptance": "Observe expected public state and explicitly report unobserved internal changes."
+      },
+      {
+        "id": "review_bundle",
+        "when": "A reviewer needs a trace of source references, supplied records and decisions.",
+        "existing_system": "Existing records and approval authority remain authoritative.",
+        "aun_role": "Collect supported case steps and verification gaps.",
+        "acceptance": "Compare manifest and supplied packages against a predeclared checklist; human reviewer decides adequacy."
+      }
+    ],
+    "decision_boundary": "A potential fit is not a purchase recommendation, audit opinion or production approval. Client evaluates alternatives, permissions, data classification and costs. No confidential or personal payloads to Public."
+  },
+  "profiles": {
+    "public": "AVAILABLE: nonpersonal, nonconfidential payloads only",
+    "business_private": "BLOCKED",
+    "local_sovereign": "EXPERIMENTAL; synthetic only; Windows and real client acceptance open"
+  },
+  "limits": [
+    "Audit preparation, not a substitute for an auditor or statutory audit.",
+    "Technical verification is not legal or governance approval.",
+    "Hash and signature do not establish factual truth.",
+    "No universal audit coverage, uniqueness, certification or patent grant asserted.",
+    "No automatic registration, payment, repeated execution or transfer of secrets.",
+    "Client decides whether to use the service."
+  ],
+  "links": {
+    "trial_mcp": "https://agents.datenschaz.de/_api/mcp?profile=trial",
+    "standard_mcp": "https://agents.datenschaz.de/_api/mcp",
+    "start": "https://agents.datenschaz.de/start",
+    "catalog": "https://agents.datenschaz.de/_api/v1/catalog",
+    "release_feed": "https://agents.datenschaz.de/_api/v1/changelog",
+    "foundation_sdk": "https://agents.datenschaz.de/foundation-sdk.json",
+    "audit_starter_kits": "https://agents.datenschaz.de/audit-starter-kits.json",
+    "evidence_model": "https://agents.datenschaz.de/evidenz",
+    "offline_verifier": "https://github.com/AXYBYBXBBA/agent-utility-network/tree/main/verifier",
+    "format": "https://agents.datenschaz.de/spec/aun-ep-0.1.md"
+  }
+}
