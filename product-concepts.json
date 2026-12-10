@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "distribution": "0.6.1-experimental",
+  "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+  "notice_de": "KI-generierte Designvisualisierungen mit fiktiven Beispielwerten. Keine Screenshots der laufenden Software, Kundenstatistiken oder Produktabnahme.",
+  "notice_en": "AI-generated design concepts with fictional sample values. Not screenshots of the running software, customer statistics or acceptance evidence.",
+  "concepts": [
+    {
+      "id": "workbench",
+      "title": "Local Sovereign Workbench",
+      "description": "Lokale Berechnungen, Hash-Prüfungen und Nachweise.",
+      "image": "/_cdn/static/25072411-edfc-463e-b798-5e6fa2c1e227-aun-concept-workbench-v1.png",
+      "details": "/local-sovereign.md",
+      "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+      "runtime_status": "EXPERIMENTAL",
+      "not_actual_screenshot": true
+    },
+    {
+      "id": "widgets",
+      "title": "Local Widgets",
+      "description": "Kompakte Prüf- und Vergleichswerkzeuge.",
+      "image": "/_cdn/static/3afe7c10-d194-4ce3-860f-a199a29d2fd5-aun-concept-widgets-v1.png",
+      "details": "/local-sovereign.md",
+      "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+      "runtime_status": "EXPERIMENTAL",
+      "not_actual_screenshot": true
+    },
+    {
+      "id": "finance",
+      "title": "Finance Verify",
+      "description": "Dezimalberechnungen und CSV-Abgleich; keine direkte ERP-Anbindung.",
+      "image": "/_cdn/static/ee8c6c37-9fb7-4796-9ac9-5b76774e4fe2-aun-concept-finance-v1.png",
+      "details": "/tools/dezimalrechner",
+      "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+      "runtime_status": "EXPERIMENTAL",
+      "not_actual_screenshot": true
+    },
+    {
+      "id": "integration",
+      "title": "Integration Center",
+      "description": "Konfigurationsvorlagen und dokumentierte Integrationswege; keine bestätigte Client-Abnahme.",
+      "image": "/_cdn/static/948b1d54-ddf8-4d07-93f3-79692ce2c697-aun-concept-integration-v1.png",
+      "details": "/integrations.json",
+      "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+      "runtime_status": "EXPERIMENTAL",
+      "not_actual_screenshot": true
+    },
+    {
+      "id": "studio",
+      "title": "Product Studio",
+      "description": "Gemeinsame Oberfläche für experimentelle Prüfmodule.",
+      "image": "/_cdn/static/de582006-f760-45b7-8a54-372a0e62350c-aun-concept-studio-v1.png",
+      "details": "/local-products.json",
+      "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+      "runtime_status": "EXPERIMENTAL",
+      "not_actual_screenshot": true
+    },
+    {
+      "id": "administration",
+      "title": "Administration Evidence",
+      "description": "Vorprüfung übergebener Checklisten und Eingangsreferenzen, keine amtliche Freigabe.",
+      "image": "/_cdn/static/f92b0615-2cdd-4e81-80fc-d3d590cbaefe-aun-concept-administration-v1.png",
+      "details": "/verwaltung",
+      "visual_status": "SYNTHETIC_DESIGN_CONCEPT",
+      "runtime_status": "EXPERIMENTAL",
+      "not_actual_screenshot": true
+    }
+  ]
+}
