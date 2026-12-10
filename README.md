@@ -22,6 +22,16 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 > This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted execution engine and separate Local Sovereign runtime are not published or licensed by this repository.
 
+## AUN Evidence Foundation 0.2.0 — Developer Preview
+
+**Internet of Evidence** — optional local JavaScript/Python integration. Add a persistent SQLite evidence journal, explicit invocation wrappers, audit export and a separate AUN reference-verifier bridge to existing agents. No automatic installation or execution.
+
+- [Download SDK ZIP](https://agents.datenschaz.de/_cdn/static/6123f337-83ea-4c3b-90a4-1481429edbd7-AUN-Evidence-Foundation-0.2.0.zip)
+- [Distribution metadata, SHA-256 and scoped acceptance results](foundation-sdk.json)
+- [Integration start](https://agents.datenschaz.de/start)
+
+21 JavaScript and 9 Python tests passed on Linux. Supplemental tests used the actual JavaScript LangChain runnable, OpenAI Agents SDK with a local scripted model (no external model request) and MCP SDK with a live synthetic AUN trial. Windows, native Claude/ChatGPT and real model-provider acceptance remain open. The local journal is unsigned and unencrypted; an external trusted checkpoint is required for completeness. Developer preview only; no open-source license granted for this separate SDK, no npm/PyPI release or production certification.
+
 ## Release 1.2.4 and operating profiles
 
 - **Public 1.2.4:** REST/MCP; 16 tools and five discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
