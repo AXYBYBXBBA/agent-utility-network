@@ -22,10 +22,10 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 > This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted execution engine and separate Local Sovereign runtime are not published or licensed by this repository.
 
-## Release 1.2.2 and operating profiles
+## Release 1.2.3 and operating profiles
 
-- **Public 1.2.2:** live REST/MCP; 16 tools and four discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
-- **Local Sovereign 0.6.1:** experimental distribution (runtime 0.6.0), 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
+- **Public 1.2.3:** live REST/MCP; 16 tools and four discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
+- **Local Sovereign 0.7.1:** experimental distribution (gateway runtime 0.6.0), manual encrypted Local Vault, offline acceptance helper, 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
 - **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
 
 ### German administration and bureaucracy
@@ -155,3 +155,7 @@ No key, nothing uploaded: [SHA-256 calculator](https://agents.datenschaz.de/tool
 Operator: Datenschaz Deutschland UG (haftungsbeschränkt), Brunckstraße 10a, 67346 Speyer, Germany · [Imprint](https://agents.datenschaz.de/impressum) · [Terms (B2B)](https://agents.datenschaz.de/agb)
 
 Code examples, `verifier/`, `test-vectors/` and `trust-anchors.datenschaz.json`: MIT License. `spec/`: CC BY 4.0. All other content, including this README, the icon and names: © Datenschaz Deutschland UG (haftungsbeschränkt), all rights reserved. Details in `LICENSE`.
+
+## Restricted trial profile and operating models
+
+The optional keyless endpoint `https://agents.datenschaz.de/_api/mcp?profile=trial` exposes seven tools only; no account, purchase or case creation operations. Existing quotas apply. See [operating models](betriebsmodelle.md), [guided start](start.md), [design concepts](produktwelten.md) and [local guide](local-sovereign.md). Design concepts are synthetic, not actual screenshots. Local Windows and real MCP client acceptance remain open.
