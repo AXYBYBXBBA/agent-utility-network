@@ -9,6 +9,7 @@
 Exact decimal math, SHA-256 hash verification, JSON Schema validation and citation source checks over REST, OpenAPI 3.1 and a remote MCP server. Built by [Datenschaz Deutschland UG (haftungsbeschränkt)](https://datenschaz.de).
 
 - Website & docs: https://agents.datenschaz.de/docs
+- Guided start with live synthetic calculation and verification: https://agents.datenschaz.de/start
 - MCP endpoint (Streamable HTTP): `https://agents.datenschaz.de/_api/mcp`
 - OpenAPI 3.1: https://agents.datenschaz.de/openapi.json
 - Machine-readable catalog: https://agents.datenschaz.de/_api/v1/catalog
@@ -21,9 +22,9 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 > This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted execution engine and separate Local Sovereign runtime are not published or licensed by this repository.
 
-## Release 1.2.1 and operating profiles
+## Release 1.2.2 and operating profiles
 
-- **Public 1.2.1:** live REST/MCP; 16 tools and four discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
+- **Public 1.2.2:** live REST/MCP; 16 tools and four discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
 - **Local Sovereign 0.6.1:** experimental distribution (runtime 0.6.0), 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
 - **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
 
@@ -65,6 +66,10 @@ LLMs and agents are bad at exact arithmetic and tend to report success without p
 Use MCP `tools/list` or the [live catalog](https://agents.datenschaz.de/_api/v1/catalog) for the full current inventory. New cases are private by default. Human approval links record decisions by link holders, not verified identities.
 
 1 credit = 0.001 € in the Starter pack. Prices incl. 19 % German VAT, business customers only.
+
+## Guided onboarding
+
+Try the synthetic live demo at [/start](https://agents.datenschaz.de/start) without creating an account. Missing-key and schema errors return structured recovery guidance; preserve the user's actual input rather than substituting example values. Registration and terms acceptance remain user decisions. Do not send secrets in chat or personal/confidential payloads to the public service. Registration monitoring uses aggregate event counts, not linked visitor sessions; internal/test accounts are separated in the owner dashboard.
 
 ## Connect via MCP
 
