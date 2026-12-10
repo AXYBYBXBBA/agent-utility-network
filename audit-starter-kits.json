@@ -1,0 +1,74 @@
+{
+  "schema": "AUN-AUDIT-STARTER-KITS/1.0",
+  "status": "REPORTED",
+  "scope": "Synthetische Evaluierung, keine Auditfreigabe. Keine vertraulichen oder personenbezogenen Daten an Public.",
+  "trial_examples": "https://agents.datenschaz.de/trial-examples.json",
+  "sdk": "https://agents.datenschaz.de/foundation-sdk.json",
+  "kits": [
+    {
+      "id": "finance",
+      "name": "Finance / ERP",
+      "problem": "Berechnungen für Rechnungen und Abstimmungen nachvollziehbar machen.",
+      "tool": "calc_decimal",
+      "input": {
+        "input": {
+          "op": "sum",
+          "values": [
+            "0.1",
+            "0.2"
+          ],
+          "scale": 2
+        }
+      },
+      "expected": "0.30",
+      "check": "Ergebnis und Paketbindung prüfen; keine Aussage über Zahlung oder Buchführung."
+    },
+    {
+      "id": "integrity",
+      "name": "Dokumentenintegrität",
+      "problem": "Datei- und Datensatzversionen anhand eines bekannten Soll-Hashs vergleichen.",
+      "tool": "hash_sha256_verify",
+      "example": "integrity",
+      "expected": "MATCH bei bekanntem synthetischem Soll-Hash",
+      "check": "Soll-Hash aus vertrauenswürdiger Quelle beziehen; Integrität ist keine Authentizität."
+    },
+    {
+      "id": "software",
+      "name": "Software / DevOps",
+      "problem": "Strukturfehler in Schnittstellendaten erkennen und dokumentieren.",
+      "tool": "json_schema_validate",
+      "example": "software",
+      "expected": "valid=false im synthetischen Negativtest",
+      "check": "Schema und Version festlegen; keine vollständige Sicherheitsprüfung."
+    },
+    {
+      "id": "research",
+      "name": "KI / Quellen",
+      "problem": "Vorhandene und fehlende Zitate in bereitgestellten Quellen unterscheiden.",
+      "tool": "claim_source_check",
+      "example": "research",
+      "expected": "QUOTE_FOUND / QUOTE_NOT_FOUND / NO_SOURCE",
+      "check": "Quellenautorität und Wahrheit separat prüfen."
+    },
+    {
+      "id": "workflow",
+      "name": "Agenten / Prozess-Audit",
+      "problem": "Aufruf, Vorzustand und Rückgabe lokal festhalten.",
+      "tool": null,
+      "example": "foundation-sdk",
+      "expected": "Lokale PRE/POST-Einträge oder UNKNOWN",
+      "check": "SDK 0.2.0 Developer Preview; externe Freigabe und Vollständigkeit separat prüfen."
+    }
+  ],
+  "pilot": {
+    "contact": "deutschland@datenschaz.de",
+    "process": [
+      "Anwendungsfall und Evidenzlücke definieren",
+      "Synthetischen Test ausführen",
+      "Ausgangsaufwand und Kriterien festhalten",
+      "Angebot und Datenfreigabe separat vereinbaren"
+    ],
+    "status": "PILOT_INQUIRIES_INVITED",
+    "no_commitment": true
+  }
+}
