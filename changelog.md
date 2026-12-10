@@ -2,6 +2,11 @@
 
 Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelog. MCP: get_release_feed with no arguments, or resources/read for the same URL. Free; no key on the public endpoint. Publisher release information, not an independently signed attestation.
 
+## Public 1.2.2 — 2026-12-10
+- Keyless synthetic calculation and verification demo, guided onboarding and structured error recovery.
+- Aggregate registration events and separate internal/test accounts; no individual visitor identifiers or database schema migration.
+- Existing tools, pricing and access rules unchanged. External registry publication separate.
+
 ## Public 1.2.1 — 2026-12-09
 - New integration status JSON and MCP resource: 33 integration routes, distinguish templates, tested local cores and planned integrations.
 - Corrected local distribution metadata (0.6.1, runtime 0.6.0 unchanged); registry descriptor provided separately from official registry publication.
