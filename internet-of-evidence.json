@@ -1,0 +1,21 @@
+{
+  "schema": "DATENSCHAZ-INTERNET-OF-EVIDENCE/1.0",
+  "brand": "DATENSCHAZ DEUTSCHLAND",
+  "market_vision": "Internet of Evidence",
+  "statement": "Intelligence. Knowledge. Action. Evidence.",
+  "mission": "Don't replace existing intelligence. Make it verifiable.",
+  "foundation": "Powered by DBEO/EOM evidence principles",
+  "status": "PUBLISHER_REPORTED_MARKET_VISION",
+  "scope": "An umbrella positioning, not a claim of exclusive trademark rights, patent grant, universal audit coverage or standards compliance.",
+  "architecture": {
+    "DBEO": "Evidence structure",
+    "EOM": "Evidence Operating Model",
+    "AUN": "Agent Utility Network; supported public services, separate verification, provisional AUN-EP adapter"
+  },
+  "links": {
+    "product": "https://agents.datenschaz.de",
+    "profile": "https://agents.datenschaz.de/product-profile.json",
+    "evaluate": "https://agents.datenschaz.de/start",
+    "visual": "https://agents.datenschaz.de/_cdn/static/33f01863-d88f-4c78-9275-97b60c5e3f6a-internet-of-evidence.png"
+  }
+}
