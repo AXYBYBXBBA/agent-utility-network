@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agents.datenschaz.de/response-context.schema.json",
+  "title": "AUN unsigned response context",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "publisher",
+    "metadata_status",
+    "response_status",
+    "execution_status",
+    "verification_status",
+    "governance_status",
+    "signed",
+    "meaning",
+    "evidence_model",
+    "schema_url"
+  ],
+  "properties": {
+    "schema": {
+      "const": "AUN-RESPONSE-CONTEXT/1.0"
+    },
+    "publisher": {
+      "const": "Datenschaz Deutschland UG (haftungsbeschränkt)"
+    },
+    "metadata_status": {
+      "const": "REPORTED"
+    },
+    "response_status": {
+      "enum": [
+        "ERROR_RETURNED",
+        "RESULT_RETURNED"
+      ]
+    },
+    "execution_status": {
+      "enum": [
+        "UNKNOWN",
+        "NOT_PERFORMED_REPORTED",
+      "REPLAY_REPORTED",
+        "SUCCESS_REPORTED",
+        "FAILED_REPORTED"
+      ]
+    },
+    "verification_status": {
+      "const": "UNKNOWN"
+    },
+    "governance_status": {
+      "const": "UNKNOWN"
+    },
+    "signed": {
+      "const": false
+    },
+    "meaning": {
+      "type": "string"
+    },
+    "reason_code": {
+      "enum": [
+        "UNAUTHENTICATED",
+        "INVALID_KEY",
+        "INPUT_SCHEMA_VIOLATION",
+        "INVALID_INPUT",
+        "INVALID_CASE_ID",
+        "INVALID_DISCLOSURE",
+        "INVALID_IDEMPOTENCY_KEY",
+        "INVALID_TRIAL_ID",
+        "INPUT_TOO_LARGE",
+        "TRIAL_PROFILE_DENIED",
+        "TRIAL_LIMIT_REACHED",
+        "RATE_LIMITED",
+        "PERSONAL_DATA_DETECTED",
+        "KEY_SCOPE_DENIED",
+        "INSUFFICIENT_CREDITS",
+        "EXECUTION_FAILED",
+        "UNKNOWN_TOOL",
+        "PROTOCOL_ERROR",
+        "SERVER_ERROR"
+      ]
+    },
+    "recovery_action": {
+      "enum": [
+        "AUTHORIZATION_REQUIRED",
+        "CORRECT_INPUT",
+        "PROFILE_BOUNDARY",
+        "WAIT_FOR_QUOTA",
+        "DATA_BOUNDARY",
+        "USER_DECISION_REQUIRED",
+        "REVIEW_FAILURE",
+        "DISCOVER_TOOLS",
+        "CHECK_PROTOCOL"
+      ]
+    },
+    "recovery": {
+      "type": "string"
+    },
+    "trial_profile_url": {
+      "const": "https://agents.datenschaz.de/_api/mcp?profile=trial"
+    },
+    "quickstart_url": {
+      "const": "https://agents.datenschaz.de/start"
+    },
+    "evidence_model": {
+      "const": "https://agents.datenschaz.de/evidenz"
+    },
+    "schema_url": {
+      "const": "https://agents.datenschaz.de/response-context.schema.json"
+    }
+  }
+}
