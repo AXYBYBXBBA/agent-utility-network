@@ -2,6 +2,11 @@
 
 Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelog. MCP: get_release_feed with no arguments, or resources/read for the same URL. Free; no key on the public endpoint. Publisher release information, not an independently signed attestation.
 
+## Public 1.2.4 — 2026-12-10
+- Optional unsigned MCP result metadata, separately readable error context, JSON-RPC error data and REST product response header. Existing structured results, REST bodies and signed packages unchanged.
+- Public response-context descriptor and JSON Schema, discoverable through MCP resources and the release catalog.
+- Owner UTC daily counts; restricted trial, malformed call, role and case/checkout rate-limit denials counted prospectively. No historical reconstruction.
+
 ## Public 1.2.3 — 2026-12-10
 - Optional restricted keyless MCP profile with seven free tools. No paid calls, account operations or case creation in this profile. Shared existing quotas and standard MCP unchanged.
 - Dashboard version marker and trial discovery in catalog.
