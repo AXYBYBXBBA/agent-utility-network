@@ -22,9 +22,9 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 > This repository contains documentation, the registry entry, examples, **the open-source offline verifier, the format specification and the test vectors**. The hosted execution engine and separate Local Sovereign runtime are not published or licensed by this repository.
 
-## Release 1.2.3 and operating profiles
+## Release 1.2.4 and operating profiles
 
-- **Public 1.2.3:** live REST/MCP; 16 tools and four discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
+- **Public 1.2.4:** REST/MCP; 16 tools and five discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
 - **Local Sovereign 0.7.1:** experimental distribution (gateway runtime 0.6.0), manual encrypted Local Vault, offline acceptance helper, 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
 - **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
 
@@ -71,6 +71,10 @@ Use MCP `tools/list` or the [live catalog](https://agents.datenschaz.de/_api/v1/
 
 Try the synthetic live demo at [/start](https://agents.datenschaz.de/start) without creating an account. Missing-key and schema errors return structured recovery guidance; preserve the user's actual input rather than substituting example values. Registration and terms acceptance remain user decisions. Do not send secrets in chat or personal/confidential payloads to the public service. Registration monitoring uses aggregate event counts, not linked visitor sessions; internal/test accounts are separated in the owner dashboard.
 
+## Evidence Response Context
+
+Version 1.2.4 adds optional unsigned publisher metadata to MCP tool results and REST product response headers (`X-AUN-Response-Context`). Errors also expose readable recovery context. The metadata distinguishes reported success, replay, non-execution, failure and unknown execution; verification and governance stay separate. See [context descriptor](response-context.json) and [JSON Schema](response-context.schema.json). Clients may ignore it. No automatic registration, purchase, retry, permission changes or substitution of user input. Existing structured results and signed packages are unchanged. External registry publication is separate.
+
 ## Connect via MCP
 
 **Claude Code**
@@ -107,7 +111,7 @@ These frameworks connect over MCP, with copy-paste setup in [integrations.md](ht
 
 ## Share the proof
 
-Every result carries three things:
+Successful product results carry evidence references, including:
 
 - `evidence.share_url`: a check page; preserve the complete access link including any token, and share only with intended recipients.
 - `evidence.badge_url`: an SVG badge.
@@ -137,7 +141,7 @@ More: [`quickstart.py`](quickstart.py) (Python), [`quickstart.mjs`](quickstart.m
 
 ## What the evidence proves – and what it does not
 
-- A **signature** proves origin and integrity of the package, **not** that the result is correct for your purpose.
+- A valid **signature** binds the package to the signing key and protects integrity; key attribution and correctness require separate evidence.
 - A **hash match** proves byte identity, **not** authorship or truth.
 - The executor's `SUCCESS` is **REPORTED** until the verifier independently recomputes it. Deterministic results (decimal math, hashing, citation checks) are recomputed; JSON Schema validation is currently reported as `Correctness=UNKNOWN` → `ESCALATED`.
 - Unknown stays unknown. Details: https://agents.datenschaz.de/evidenz
