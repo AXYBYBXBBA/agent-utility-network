@@ -16,6 +16,6 @@
     "product": "https://agents.datenschaz.de",
     "profile": "https://agents.datenschaz.de/product-profile.json",
     "evaluate": "https://agents.datenschaz.de/start",
-    "visual": "https://agents.datenschaz.de/_cdn/static/33f01863-d88f-4c78-9275-97b60c5e3f6a-internet-of-evidence.png"
+    "foundation_sdk": "https://agents.datenschaz.de/foundation-sdk.json"
   }
 }
