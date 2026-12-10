@@ -6,8 +6,10 @@ Evidence rules: a hash proves byte identity, not truth; a signature proves origi
 
 ## Release discovery and capability status
 - [Machine-readable release feed](https://agents.datenschaz.de/_api/v1/changelog) — free JSON, no key. MCP tool get_release_feed (no arguments), or resources/read with that URL. [Readable changelog](https://agents.datenschaz.de/changelog.md).
-- Public server 1.2.2: existing cloud services and prepaid credits; nonconfidential payloads only. Business Private: BLOCKED pending contractual and technical approval. Local Sovereign 0.6.1 (runtime 0.6.0): EXPERIMENTAL, separate HTML workbench and local stdio gateway, not a remote endpoint or licensed production service. [Local gateway guide](https://agents.datenschaz.de/local-sovereign.md).
+- Public server 1.2.3: existing cloud services and prepaid credits; nonconfidential, nonpersonal payloads only. Business Private: BLOCKED pending contractual and technical approval. Local Sovereign 0.7.1 (gateway runtime 0.6.0): EXPERIMENTAL, separate HTML workbench, local encrypted vault and stdio gateway, not a remote endpoint or licensed production service. [Local gateway guide](https://agents.datenschaz.de/local-sovereign.md).
 - [Local product inventory](https://agents.datenschaz.de/local-products.json): six experimental modules, 15 local MCP tools and seven startup profiles. [Administration evidence use cases](https://agents.datenschaz.de/administration-use-cases.json): German and English positioning, actual implemented checks, limits, and official context sources. Both also available via MCP resources/read.
+- [Product design concepts](https://agents.datenschaz.de/produktwelten) and [machine-readable image catalog](https://agents.datenschaz.de/product-concepts.json): six synthetic design visualizations with fictional example values; not actual screenshots, customer statistics or proof of product readiness.
+- [Operating models](https://agents.datenschaz.de/betriebsmodelle.md): Public available, Business Private blocked, Local Sovereign experimental. [Guided start Markdown](https://agents.datenschaz.de/start.md), [administration Markdown](https://agents.datenschaz.de/verwaltung.md), [design concepts Markdown](https://agents.datenschaz.de/produktwelten.md).
 - [Integration status (JSON)](https://agents.datenschaz.de/integrations.json): 33 integration routes and their actual acceptance status, also available via MCP resources/read. No external client approval implied. [Registry descriptor](https://agents.datenschaz.de/server.json): publication to the official registry is a separate action.
 - Do not send personal or confidential payloads to the public cloud service. Read the feed before selecting a capability.
 
@@ -23,6 +25,7 @@ AUN proposes an evidence review layer complementary to existing administrative s
 - Full evidence model and its limits: https://agents.datenschaz.de/evidenz.md
 
 ## Try it without a key
+- Restricted trial MCP endpoint: https://agents.datenschaz.de/_api/mcp?profile=trial — seven free tools only, no account, purchase, or case operations. Same existing quotas; no Authorization header.
 calc_decimal, hash_sha256_verify, claim_source_check and json_schema_validate work without any API key. Generate a random UUID once and reuse it as the optional MCP argument trial_id or REST header X-AUN-Trial-Id: 10 calls per UTC day per ID, shared ceilings 100 per IP and 2000 globally. Without an ID, the IP ceiling is shared. A trial ID is not authentication; do not rotate IDs to evade limits. Each success returns a real signed package and shareable evidence.share_url. Do not send personal data; the input is part of the package.
 
 ## Start
