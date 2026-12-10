@@ -2,7 +2,13 @@
 
 Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelog. MCP: get_release_feed with no arguments, or resources/read for the same URL. Free; no key on the public endpoint. Publisher release information, not an independently signed attestation.
 
+## Public 1.2.3 — 2026-12-10
+- Optional restricted keyless MCP profile with seven free tools. No paid calls, account operations or case creation in this profile. Shared existing quotas and standard MCP unchanged.
+- Dashboard version marker and trial discovery in catalog.
+- Operating model overview, four Markdown discovery pages and updated local distribution discovery.
+
 ## Public 1.2.2 — 2026-12-10
+- Website-only design gallery update: six clearly labeled synthetic product concepts; no change to MCP/API runtime version.
 - Keyless synthetic calculation and verification demo, guided onboarding and structured error recovery.
 - Aggregate registration events and separate internal/test accounts; no individual visitor identifiers or database schema migration.
 - Existing tools, pricing and access rules unchanged. External registry publication separate.
@@ -24,6 +30,12 @@ Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelo
 - New cases private by default; historical visibility retained.
 - Atomic metered executions, replay guard and signed case verification.
 - Synthetic API acceptance and migration passed; no blanket confidential-data release.
+
+## Local Sovereign 0.7.1 — experimental acceptance patch
+- Corrected test metadata; local offline integrity/regression runner. 73 tests and 68 file hashes verified from extracted ZIP. Gateway runtime unchanged; actual Windows acceptance open.
+
+## Local Sovereign 0.7 — experimental
+- Local Vault: explicit encrypted multi-record bundle export and restore. Not a cloud or MCP tool. No confidential processing approval.
 
 ## Local Sovereign 0.6.1 — experimental distribution patch
 - Integration inventory corrected to 15 tools and seven startup profiles; 68 regression tests repeated. Runtime remains 0.6.0-experimental. No external host acceptance or confidential-data release.
