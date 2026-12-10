@@ -1,0 +1,96 @@
+{
+  "schema": "AUN-FOUNDATION-DISTRIBUTION/1.0",
+  "metadata_status": "REPORTED",
+  "publisher": "Datenschaz Deutschland UG (haftungsbeschränkt)",
+  "product": "AUN Evidence Foundation",
+  "version": "0.2.0",
+  "maturity": "DEVELOPER_PREVIEW",
+  "market_vision": "Internet of Evidence",
+  "purpose": "Add local evidence journaling and explicit invocation wrappers to existing software and agents. No replacement of existing systems or automatic adoption.",
+  "distribution": {
+    "type": "source_zip",
+    "url": "https://agents.datenschaz.de/_cdn/static/6123f337-83ea-4c3b-90a4-1481429edbd7-AUN-Evidence-Foundation-0.2.0.zip",
+    "sha256": "56baee449d0fe2022c0369a6a20413de48ab54b81aae1dde38bc0a47ea7bd2db",
+    "bytes": 30543,
+    "license_status": "No open-source license granted; public developer preview, usage terms for production/redistribution require clarification.",
+    "npm_registry": "NOT_PUBLISHED",
+    "pypi": "NOT_PUBLISHED"
+  },
+  "capabilities": [
+    "SQLite WAL local journal with committed PRE/POST and interrupted operation review; no automatic replay",
+    "Native JavaScript and Python implementations using the same journal format",
+    "Explicit generic invocation, LangChain, OpenAI Agents SDK and MCP adapters",
+    "Pinned existing AUN reference verifier bridge; distinct report, local governance UNKNOWN",
+    "Local audit export and external-checkpoint comparison"
+  ],
+  "requirements": {
+    "node": ">=22.13",
+    "python": ">=3.10",
+    "network": "Core local; fixed synthetic live tests opt-in. No personal/confidential public payloads.",
+    "core_dependencies": 0
+  },
+  "acceptance": {
+    "date": "2026-12-10",
+    "archive_sha256_verified": true,
+    "local_linux": {
+      "node": "22.16.0",
+      "node_tests_passed": 21,
+      "python": "3.13.5",
+      "python_tests_passed": 9,
+      "failed": 0,
+      "crash_process_test": "PASS",
+      "cross_language_journal": "PASS"
+    },
+    "supplemental_after_archive": {
+      "scope": "Downloaded exact SHA-256 archive, executed real JS framework wrappers in isolated Floot VM; no change to archive bytes.",
+      "langchain": {
+        "package": "@langchain/core",
+        "version": "1.5.4",
+        "status": "PASS_SYNTHETIC_RUNNABLE"
+      },
+      "openai_agents": {
+        "package": "@openai/agents",
+        "version": "0.23.2",
+        "status": "PASS_REAL_RUNNER_SCRIPTED_MODEL",
+        "external_model_request": false
+      },
+      "mcp": {
+        "package": "@modelcontextprotocol/sdk",
+        "version": "1.32.2",
+        "status": "PASS_LIVE_AUN_TRIAL",
+        "tools": 7,
+        "output": "0.30",
+        "credits_charged": 0,
+        "journal_events": 6
+      }
+    },
+    "reference_verifier": {
+      "status": "PASS_SYNTHETIC_VALID_AND_TAMPERED",
+      "sha256": "932d93c14811f7ec09aafda0390f6e503c8113a315049cc0be57469838768a8a",
+      "valid": "ACCEPTED",
+      "tampered": "REJECTED",
+      "organizational_independence": "UNKNOWN"
+    },
+    "not_tested": [
+      "Windows",
+      "Claude native host",
+      "ChatGPT native host",
+      "real model/provider call",
+      "Python third-party framework packages",
+      "power-loss and adversarial storage conditions"
+    ]
+  },
+  "limitations": [
+    "Local journal unsigned and unencrypted; external trusted checkpoint required for completeness.",
+    "Policy checks declarations, not actual authorization or sandbox enforcement.",
+    "No exactly-once external side effects or automatic recovery execution.",
+    "Not DBEO specification or AUN-EP format; not Local Sovereign or Business Private.",
+    "No certification, legal audit opinion or production readiness claim."
+  ],
+  "integration": {
+    "pattern": "Wrap a selected existing operation locally, record declared PRE before execution, preserve reported POST or UNKNOWN, separately verify supplied AUN packages, export for scoped review.",
+    "selection": "Use only if it addresses an actual evidence gap. Existing project permissions, data classification and cost approval remain authoritative.",
+    "product_profile": "https://agents.datenschaz.de/product-profile.json",
+    "start": "https://agents.datenschaz.de/start"
+  }
+}
