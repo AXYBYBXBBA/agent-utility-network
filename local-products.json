@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "publisher": "Datenschaz Deutschland UG (haftungsbeschränkt)",
-  "local_distribution_version": "0.6.1-experimental",
+  "local_distribution_version": "0.7.1-experimental",
   "status": "EXPERIMENTAL",
   "scope": "SYNTHETIC_ONLY",
   "confidential_processing_approved": false,
@@ -169,12 +169,25 @@
     "host_may_transmit_inputs_outputs": true
   },
   "tests": {
-    "passed": 68,
+    "passed": 73,
     "failed": 0,
-    "environment": "Linux / Node.js 22.16.0; real stdio child processes, shared browser source, synthetic DOM and cryptographic tests; Windows and real MCP host acceptance open"
+    "environment": "Linux Node.js 22.16.0: extracted ZIP, real stdio subprocess tests, synthetic DOM and cryptography, 73 tests; actual Windows/browser/real host acceptance outstanding."
   },
   "administration_use_cases": "https://agents.datenschaz.de/administration-use-cases.json",
   "contact": "mailto:deutschland@datenschaz.de",
   "evidence_note": "Publisher metadata; no independent certification, production license or confidential-data approval.",
-  "runtime_version": "0.6.0-experimental"
+  "runtime_version": "0.6.0-experimental",
+  "local_vault": {
+    "status": "EXPERIMENTAL",
+    "scope": "Explicit AES-256-GCM encrypted JSON bundle of up to 100 records; integrity and duplicate checks; manual restore.",
+    "mcp_tool": false,
+    "cloud_execution_available": false,
+    "confidential_processing_approved": false
+  },
+  "acceptance": {
+    "runner": "CHECK-WINDOWS.cmd",
+    "status": "LINUX_NODE_TESTED_WINDOWS_OPEN",
+    "checked_files": 68,
+    "does_not_install": true
+  }
 }
