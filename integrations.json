@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "distribution_version": "0.6.1-experimental",
+  "distribution_version": "0.7.1-experimental",
   "runtime_version": "0.6.0-experimental",
   "date": "2026-12-09",
   "scope": "Public discovery metadata only; separate experimental local package",
