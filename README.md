@@ -40,9 +40,9 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 21 JavaScript and 9 Python tests passed on Linux. Supplemental tests used the actual JavaScript LangChain runnable, OpenAI Agents SDK with a local scripted model (no external model request) and MCP SDK with a live synthetic AUN trial. Windows, native Claude/ChatGPT and real model-provider acceptance remain open. The local journal is unsigned and unencrypted; an external trusted checkpoint is required for completeness. Developer preview only; no open-source license granted for this separate SDK, no npm/PyPI release or production certification.
 
-## Release 1.2.4 and operating profiles
+## Release 1.2.5 and operating profiles
 
-- **Public 1.2.4:** REST/MCP; 16 tools and eight discovery resources. Four trial tools, free release discovery and verification are available without a key; scoped credentials are required for other operations. Public payloads must not contain personal or confidential data.
+- **Public 1.2.5:** REST/MCP. Anonymous discovery returns seven public tools (four bounded execution tools and three free verification/discovery tools). Live admin keys see 16 tools, live member/agent keys 15, execution-only test keys 10. Module filters may narrow discovery. Execution-time authorization still applies. Refresh tools/list after changing credentials. No personal or confidential payloads.
 - **Local Sovereign 0.7.1:** experimental distribution (gateway runtime 0.6.0), manual encrypted Local Vault, offline acceptance helper, 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
 - **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
 
@@ -83,7 +83,7 @@ LLMs and agents are bad at exact arithmetic and tend to report success without p
 
 Use MCP `tools/list` or the [live catalog](https://agents.datenschaz.de/_api/v1/catalog) for the full current inventory. New cases are private by default. Human approval links record decisions by link holders, not verified identities.
 
-1 credit = 0.001 € in the Starter pack. Prices incl. 19 % German VAT, business customers only.
+Starter: 5,000 credits for €15 (€0.003 per credit); 25,000 for €60; 150,000 for €300. Prices incl. 19% German VAT, business customers only. See the [live catalog](https://agents.datenschaz.de/_api/v1/catalog).
 
 ## Project fit and audit starter kits
 
@@ -104,6 +104,14 @@ Try the synthetic live demo at [/start](https://agents.datenschaz.de/start) with
 Version 1.2.4 adds optional unsigned publisher metadata to MCP tool results and REST product response headers (`X-AUN-Response-Context`). Errors also expose readable recovery context. The metadata distinguishes reported success, replay, non-execution, failure and unknown execution; verification and governance stay separate. See [context descriptor](response-context.json) and [JSON Schema](response-context.schema.json). Clients may ignore it. No automatic registration, purchase, retry, permission changes or substitution of user input. Existing structured results and signed packages are unchanged. External registry publication is separate.
 
 ## Connect via MCP
+
+**Anonymous evaluation (Claude Code):**
+
+```bash
+claude mcp add --transport http agent-utility-network-trial https://agents.datenschaz.de/_api/mcp
+```
+
+Omit Authorization for anonymous trials. Use the returned tool schema; account-only idempotency options are not supported. Refresh discovery after connecting an authorized account.
 
 **Claude Code**
 
