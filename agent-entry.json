@@ -8,6 +8,7 @@
   "business_value": "https://agents.datenschaz.de/business-value.json",
   "examples": "https://agents.datenschaz.de/trial-examples.json",
   "account": "https://agents.datenschaz.de/konto",
+  "local_browser_privacy": {"descriptor":"https://agents.datenschaz.de/privacy-capture.json","url":"https://agents.datenschaz.de/tools/privacy-capture","remote_execution":false,"review_required":true},
   "entry_paths": {
     "agent": {"mode":"FREE_BOUNDED_TRIAL","url":"https://agents.datenschaz.de/start","account_required_for_trial":false},
     "self_service": {"mode":"FREE_LOCAL_PREPARATION_OPTIONAL_CREDIT_CHECKS","url":"https://agents.datenschaz.de/supplier-evidence","report":"https://agents.datenschaz.de/tools/evidenztabelle","pricing":"https://agents.datenschaz.de/preise"},

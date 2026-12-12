@@ -2,6 +2,11 @@
 
 Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelog. MCP: get_release_feed with no arguments, or resources/read for the same URL. Free; no key on the public endpoint. Publisher release information, not an independently signed attestation.
 
+## Public 1.2.6 — 2026-12-12
+- Privacy Capture 0.1.1 browser preview: local opaque PNG redaction, optional native text detection where available and mandatory visual review. No remote image processing or signed receipt.
+- Release-scoped aggregate tool-call counters from introduction of the new measurement; no retrospective attribution.
+- Remote tool inventory, prices, quotas and authorization unchanged. The separate experimental Windows prototype and external registry publication are not part of this deployment.
+
 ## Public 1.2.5 — 2026-12-12
 - Public MCP discovery returns only keyless tools. Authenticated discovery is scoped by key role and mode; reconnect or refresh tools/list after changing credentials.
 - Public schemas, examples and integration descriptions aligned. Anonymous idempotency requests fail explicitly rather than silently losing the requested guarantee. Invalid authenticated MCP idempotency values are rejected.

@@ -1,0 +1,19 @@
+{
+  "schema": "AUN-LOCAL-TOOL-DISCOVERY/1.0",
+  "id": "privacy.capture",
+  "name": "AUN Privacy Capture",
+  "version": "0.1.1",
+  "status": "BROWSER_PREVIEW",
+  "url": "https://agents.datenschaz.de/tools/privacy-capture",
+  "execution": "interactive_browser_only",
+  "price_eur": 0,
+  "account_required": false,
+  "remote_mcp_tool": false,
+  "remote_rest_endpoint": false,
+  "capabilities": ["image import", "clipboard image paste", "user-authorized screen capture where supported", "manual rectangular redaction", "optional browser-native text recognition suggestions where supported", "opaque pixel replacement", "PNG export", "optional unsigned local output-hash receipt"],
+  "privacy": {"image_upload": false, "ocr_text_upload": false, "persistent_original_storage_by_tool": false, "browser_or_os_services_outside_tool_control": true},
+  "review": {"user_confirmation_required": true, "redaction_completeness": "UNKNOWN"},
+  "limits": {"max_file_bytes": 26214400, "max_pixels": 16000000, "native_os_hotkey": false, "universal_ocr": false, "signed_evidence_package": false},
+  "integration": "Human-operated local browser tool; no automatic agent execution or permission to send original images to a remote service.",
+  "separate_desktop_prototype": {"version":"0.3.1","status":"EXPERIMENTAL","distribution":"separate local package, not hosted here","local_mcp_stdio":true,"windows_runtime_acceptance":"OPEN","human_review_required":true}
+}

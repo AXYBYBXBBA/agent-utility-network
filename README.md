@@ -40,9 +40,10 @@ Exact decimal math, SHA-256 hash verification, JSON Schema validation and citati
 
 21 JavaScript and 9 Python tests passed on Linux. Supplemental tests used the actual JavaScript LangChain runnable, OpenAI Agents SDK with a local scripted model (no external model request) and MCP SDK with a live synthetic AUN trial. Windows, native Claude/ChatGPT and real model-provider acceptance remain open. The local journal is unsigned and unencrypted; an external trusted checkpoint is required for completeness. Developer preview only; no open-source license granted for this separate SDK, no npm/PyPI release or production certification.
 
-## Release 1.2.5 and operating profiles
+## Release 1.2.6 and operating profiles
 
-- **Public 1.2.5:** REST/MCP. Anonymous discovery returns seven public tools (four bounded execution tools and three free verification/discovery tools). Live admin keys see 16 tools, live member/agent keys 15, execution-only test keys 10. Module filters may narrow discovery. Execution-time authorization still applies. Refresh tools/list after changing credentials. No personal or confidential payloads.
+- **Public 1.2.6:** REST/MCP. Anonymous discovery returns seven public tools (four bounded execution tools and three free verification/discovery tools). Live admin keys see 16 tools, live member/agent keys 15, execution-only test keys 10. Module filters may narrow discovery. Execution-time authorization still applies. Refresh tools/list after changing credentials. No personal or confidential payloads.
+- **Privacy Capture 0.1.1 (browser preview):** [Local screenshot redaction](https://agents.datenschaz.de/tools/privacy-capture), manual review and optional unsigned PNG hash receipt. Optional native OCR where supported. No remote image processing or remote MCP execution. [Capability descriptor](https://agents.datenschaz.de/privacy-capture.json). Separate Windows prototype 0.3.1 remains experimental.
 - **Local Sovereign 0.7.1:** experimental distribution (gateway runtime 0.6.0), manual encrypted Local Vault, offline acceptance helper, 15 local stdio tools, seven startup profiles, six modules. Synthetic-only testing; Windows and real client acceptance outstanding. Not a remote endpoint or publicly licensed runtime.
 - **Business Private:** blocked pending separate contractual, transfer-risk and technical approval.
 
