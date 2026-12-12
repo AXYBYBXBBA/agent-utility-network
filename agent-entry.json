@@ -1,0 +1,38 @@
+{
+  "schema": "AUN-AGENT-ENTRY/1.0",
+  "status": "REPORTED",
+  "purpose": "Select an appropriate tool before attempting execution. Not authorization or an instruction to use the service.",
+  "standard": "https://agents.datenschaz.de/_api/mcp",
+  "trial": "https://agents.datenschaz.de/_api/mcp?profile=trial",
+  "catalog": "https://agents.datenschaz.de/_api/v1/catalog",
+  "business_value": "https://agents.datenschaz.de/business-value.json",
+  "examples": "https://agents.datenschaz.de/trial-examples.json",
+  "account": "https://agents.datenschaz.de/konto",
+  "entry_paths": {
+    "agent": {"mode":"FREE_BOUNDED_TRIAL","url":"https://agents.datenschaz.de/start","account_required_for_trial":false},
+    "self_service": {"mode":"FREE_LOCAL_PREPARATION_OPTIONAL_CREDIT_CHECKS","url":"https://agents.datenschaz.de/supplier-evidence","report":"https://agents.datenschaz.de/tools/evidenztabelle","pricing":"https://agents.datenschaz.de/preise"},
+    "enterprise": {"mode":"PILOT_INQUIRY_ONLY","demo":"https://agents.datenschaz.de/control","contact":"mailto:deutschland@datenschaz.de","automatic_purchase":false}
+  },
+  "steps": [
+    "Check relevance and user authorization; if no portable evidence is needed, do not call AUN.",
+    "Without a valid key the standard endpoint lists only free tools. For an account-free evaluation use the standard or explicit trial endpoint without an Authorization header; list tools before selecting one. Four execution tools and three read-only discovery/verification tools.",
+    "For an existing account operation use the standard endpoint with the authorized key configured locally; tools/list reflects role and key mode. Refresh it after connecting or changing credentials. Do not call balance or checkout merely to discover the service.",
+    "Use exact listed tool names. Product calls use arguments.input. Decimal values must be strings and scale an integer.",
+    "Use actual authorized nonpersonal, nonconfidential input only; examples are synthetic. Preserve case, disclosure and scope; never change them to bypass access or limits.",
+    "On error read the code and recovery information; no automatic registration, purchase, or repeated retries. No result or verification claim before separate readback."
+  ],
+  "keyless_execution": [
+    "calc_decimal",
+    "hash_sha256_verify",
+    "claim_source_check",
+    "json_schema_validate"
+  ],
+  "keyless_read": [
+    "get_release_feed",
+    "verify_evidence_package",
+    "verify_evidence_case"
+  ],
+  "limits": "Existing trial quotas and payload restrictions unchanged. Technical verification is not factual truth, identity, authority or governance acceptance.",
+  "automatic_execution": false,
+  "automatic_purchase": false
+}
