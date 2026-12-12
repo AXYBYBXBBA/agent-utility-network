@@ -3,7 +3,13 @@
     "agent-utility-network": {
       "type": "http",
       "url": "https://agents.datenschaz.de/_api/mcp",
-      "headers": { "Authorization": "Bearer YOUR_API_KEY" }
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
+      }
+    },
+    "agent-utility-network-trial": {
+      "type": "http",
+      "url": "https://agents.datenschaz.de/_api/mcp?profile=trial"
     }
   }
 }
