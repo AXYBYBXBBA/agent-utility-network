@@ -2,6 +2,11 @@
 
 Canonical machine-readable source: https://agents.datenschaz.de/_api/v1/changelog. MCP: get_release_feed with no arguments, or resources/read for the same URL. Free; no key on the public endpoint. Publisher release information, not an independently signed attestation.
 
+## Public 1.2.5 — 2026-12-12
+- Public MCP discovery returns only keyless tools. Authenticated discovery is scoped by key role and mode; reconnect or refresh tools/list after changing credentials.
+- Public schemas, examples and integration descriptions aligned. Anonymous idempotency requests fail explicitly rather than silently losing the requested guarantee. Invalid authenticated MCP idempotency values are rejected.
+- Prices, quotas, evidence format, execution authorization and data restrictions unchanged. External registry publication is separate.
+
 ## Public 1.2.4 — 2026-12-10
 - Optional unsigned MCP result metadata, separately readable error context, JSON-RPC error data and REST product response header. Existing structured results, REST bodies and signed packages unchanged.
 - Public response-context descriptor and JSON Schema, discoverable through MCP resources and the release catalog.
