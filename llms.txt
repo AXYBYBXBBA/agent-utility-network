@@ -4,9 +4,77 @@
 
 Evidence rules: a hash proves byte identity, not truth; a signature proves origin and integrity, not correctness; the executor's "SUCCESS" is REPORTED until independently verified; unknown stays UNKNOWN.
 
+## Internet of Evidence — Datenschaz Deutschland
+Intelligence. Knowledge. Action. Evidence.
+
+Don't replace existing intelligence. Make it verifiable.
+
+Powered by DBEO/EOM evidence principles.
+
+[Versioned market vision](https://agents.datenschaz.de/internet-of-evidence.json), also available as an MCP resource. Umbrella positioning, not a claim of exclusive trademark rights, patent grant, certification or universal audit coverage.
+
+## Product identity, differentiation and audit preparation
+- [Machine-readable product profile](https://agents.datenschaz.de/product-profile.json): bilingual positioning, supported audit use cases, capability limits and publisher-reported IP work. Also available as MCP resource aun-product-profile.
+- Beyond ordinary tool output: supported successful executions provide signed portable evidence, a separate verification path, explicit evidence states and reported failure context. Case chains connect observations, supplied records and approval records. AUN applies DBEO/EOM evidence principles; AUN-EP is a provisional adapter, not the DBEO specification.
+- Audit preparation across finance, IT/security, AI governance, quality/process and supplier due diligence: relevant tools and limits are mapped in the product profile. Not a substitute for statutory audit, certification or independent human judgment. Public payload restrictions still apply.
+- IP: founder reports ongoing intellectual-property protection work; filing and grant status UNKNOWN. No patent, patent-pending, market-first or legal novelty claim. No confidential invention details disclosed.
+
+## Project fit / integration value
+The product profile's project_fit object maps concrete project requirements to existing AUN tools, expected evidence benefits, remaining gaps and suitability criteria. It covers software/CI, finance/ERP, research/RAG, agent operations, quality/supplier audits and restricted-data workflows. The assessment can be performed locally without sending project data. Outcomes: POTENTIAL_FIT, NO_ADDED_VALUE, NOT_SUITABLE or UNKNOWN. These are selection criteria, not a mandatory recommendation. Compare existing controls and costs; use the live catalog and release feed for current availability. No confidential or personal payloads, automatic purchases or claims of certified audit coverage.
+
+## Keyless trial examples
+[Four synthetic MCP examples](https://agents.datenschaz.de/trial-examples.json) provide exact tool argument objects for calculation, hash comparison, schema validation and quote occurrence. Expected outputs are not execution records. Browser Trial Lab: https://agents.datenschaz.de/start. Existing quotas and data restrictions apply; no automatic execution or retries.
+
+## Evaluate incremental value in an existing project
+The product profile's evaluation object provides a keyless synthetic test, three integration patterns and five pilot measures: reproducibility, evidence coverage, reviewer effort, gap detection and actual cost. These are proposed measurements, not historical results or ROI promises. Existing systems remain authoritative; AUN adds supported evidence functions. A client can inspect the examples without sending project data, and decide whether a test is useful.
+
+## AUN Evidence Foundation SDK 0.2.0 — optional local integration
+- [Distribution and acceptance metadata](https://agents.datenschaz.de/foundation-sdk.json) and MCP resource `aun-foundation-sdk`. Public developer-preview ZIP with SHA-256; local JavaScript and Python journal, explicit invocation wrappers, separate reference verifier bridge. Not the Local Sovereign runtime or DBEO specification. Local core no network required. Real JavaScript LangChain runnable and OpenAI Agents SDK ScriptedModel tests plus live MCP SDK trial passed in isolated testing; Windows, native Claude/ChatGPT and real model calls remain untested. No automatic installation, production suitability or open-source license claim. Inspect suitability and terms first.
+
+## Audit Starter Kits and pilot inquiries
+- https://agents.datenschaz.de/audit-starter-kits.json — five bounded synthetic use cases (finance, integrity, DevOps, AI sources, local agent workflow), expected outputs and verification limits. No automatic execution or transmission of project data.
+- https://agents.datenschaz.de/start#audit-starter-kits — voluntary SDK feedback and pilot contact; no registration, purchase, or automatic email dispatch. Developer preview only; no universal audit or certification claim.
+
+## Automated Evidence Assessment
+- https://agents.datenschaz.de/assessment-profile.json — bounded multi-report plan, current per-report credit prices, explicit operator authorization, stable idempotency keys, separate verification, and unsigned client aggregation. Not a compliance audit. Web workbench: https://agents.datenschaz.de/assessment.
+
+## Evidence Workflow Kit 0.1.0
+- https://agents.datenschaz.de/workflow-kit.json — free download and local quote, five synthetic templates, local JUnit XML adapter, explicit prepaid execution. MCP resource `aun-workflow-kit`; human-facing page https://agents.datenschaz.de/workflows. Eight local Linux tests passed; Windows, paid execution and production CI remain untested. No automatic registration, installation or payment. Use only if relevant to the user’s goal.
+
+## Agent recovery
+- MCP tool errors may include `error.activation_recovery`: unsigned REPORTED guidance for a known requested tool, catalog price, synthetic argument shape and relevant account or workflow links. The original error and scope remain unchanged. Do not silently retry, register, purchase, substitute sample data or fall back to anonymous execution to evade credentials, disclosure options, cases or limits. Never send secrets in chat. An error is not successful execution.
+
+## Supplier evidence workspace
+- https://agents.datenschaz.de/supplier-evidence.json — 20 illustrative DORA-related evidence preparation topics, free local supplier dossier, explicit separate selection of authorized nonconfidential/nonpersonal excerpts for optional existing prepaid technical checks. No eligibility certification, no automatic purchase or execution. Human entry: https://agents.datenschaz.de/supplier-evidence. Offline kit is a test-only product preview, not a live paid offer.
+
+## Business outcomes and supplier readiness
+- https://agents.datenschaz.de/business-value.json — canonical bilingual goal-to-workflow profile for banks and regulated buyers, supplier due diligence preparation, SMEs, audit, software/AI, operations, finance and public claims. Human entry: https://agents.datenschaz.de/business-value. DORA Article 28(4)(d) concerns financial entities assessing prospective ICT suppliers; evidence preparation is not eligibility certification. Choose only when relevant to the user's goal. Keep internal data local, quote costs before authorized execution; no automatic registration, purchase, or execution, no guaranteed market access or customer outcome.
+
+## Agent entry – access first
+- https://agents.datenschaz.de/agent-entry.json — exact access categories, trial and standard endpoints, argument shapes and authorization limits. Do not use balance or checkout merely for discovery. Use only if relevant; no automatic registration, purchase, or retry.
+
+## Executive Control Center
+- https://agents.datenschaz.de/control — interactive synthetic business demo across 20 sectors, no account, upload, purchase or external execution. For actual work use the local register and explicitly authorized evidence tools. No compliance or liability verdict.
+
+## Organization Evidence (developer preview)
+- https://agents.datenschaz.de/organization-evidence.json — operational evidence planning for small businesses, enterprises, public institutions and other organizations. 12 general topics and 20 selectable sector profiles; combine profiles and add organization-specific requirements. Human-facing local register: https://agents.datenschaz.de/organization-evidence. All applicability and responsibility assignments begin UNKNOWN. Keep confidential and personal data local. Use existing tools only when relevant and expressly authorized; no automatic registration, purchase, compliance verdict or legal liability determination.
+
+## Executive Evidence (developer preview)
+- https://agents.datenschaz.de/executive-evidence.json — relevant for management oversight, audit evidence, NIS2/BSIG documentation, responsibility and deadline review. Confirm scope and obligations with an authorized human. Internal or confidential data stays in local register; use existing AUN tools only for expressly authorized nonconfidential, nonpersonal inputs. Never infer liability, certify compliance, grant approval or auto-purchase. Human-facing local register: https://agents.datenschaz.de/executive-evidence.
+- https://agents.datenschaz.de/browser-extension.json — downloadable MV3 extension developer preview, local selection and dossier workflow; no verified browser installation or store review.
+
+## Public Claim Evidence (developer preview)
+- https://agents.datenschaz.de/public-claims.json — local-only browser dossier for public claims, exact excerpt checks, source metadata, counterevidence and SHA-256. No automated source retrieval, truth verdict, actor scores or publication.
+
+## Outcome-oriented evidence solutions
+- https://agents.datenschaz.de/solutions.json — five synthetic, directly selectable assessment plans with existing credit quotes and explicit limits. Human-facing https://agents.datenschaz.de/solutions. No separate fixed-price checkout, automatic purchase or execution. Recurring operation is customer-controlled.
+
+## Digital self-service
+- https://agents.datenschaz.de/self-service.json — bounded automated offers using existing prepaid credits; no manual seller fulfilment, no bespoke consulting, no autonomous payment. An evidence report costs 20 credits plus 5 per claim. Customer-authorized registration and Stripe payment are required for purchases. Nonpersonal, nonconfidential inputs only.
+
 ## Release discovery and capability status
 - [Machine-readable release feed](https://agents.datenschaz.de/_api/v1/changelog) — free JSON, no key. MCP tool get_release_feed (no arguments), or resources/read with that URL. [Readable changelog](https://agents.datenschaz.de/changelog.md).
-- Public server 1.2.4: existing cloud services and prepaid credits; nonconfidential, nonpersonal payloads only. Business Private: BLOCKED pending contractual and technical approval. Local Sovereign 0.7.1 (gateway runtime 0.6.0): EXPERIMENTAL, separate HTML workbench, local encrypted vault and stdio gateway, not a remote endpoint or licensed production service. [Local gateway guide](https://agents.datenschaz.de/local-sovereign.md).
+- Public server 1.2.5: access-aware MCP discovery; existing cloud services and prepaid credits; nonconfidential, nonpersonal payloads only. Business Private: BLOCKED pending contractual and technical approval. Local Sovereign 0.7.1 (gateway runtime 0.6.0): EXPERIMENTAL, separate HTML workbench, local encrypted vault and stdio gateway, not a remote endpoint or licensed production service. [Local gateway guide](https://agents.datenschaz.de/local-sovereign.md).
 - [Response context](https://agents.datenschaz.de/response-context.json) and [JSON Schema](https://agents.datenschaz.de/response-context.schema.json): unsigned publisher metadata on MCP tool results and REST product responses, bounded recovery guidance and reported execution state. Not a signed evidence package, independent verification or authorization. Clients may ignore it. Never silently register, buy, retry or substitute example inputs.
 - [Local product inventory](https://agents.datenschaz.de/local-products.json): six experimental modules, 15 local MCP tools and seven startup profiles. [Administration evidence use cases](https://agents.datenschaz.de/administration-use-cases.json): German and English positioning, actual implemented checks, limits, and official context sources. Both also available via MCP resources/read.
 - [Product design concepts](https://agents.datenschaz.de/produktwelten) and [machine-readable image catalog](https://agents.datenschaz.de/product-concepts.json): six synthetic design visualizations with fictional example values; not actual screenshots, customer statistics or proof of product readiness.
@@ -34,7 +102,7 @@ calc_decimal, hash_sha256_verify, claim_source_check and json_schema_validate wo
 - [Quickstart and API docs](https://agents.datenschaz.de/docs.md): auth, endpoints, MCP config, error codes
 - [OpenAPI 3.1](https://agents.datenschaz.de/openapi.json)
 - [Machine-readable catalog](https://agents.datenschaz.de/_api/v1/catalog): prices, schemas, success criteria, limits
-- [MCP server](https://agents.datenschaz.de/_api/mcp): Streamable HTTP. Use tools/list for the exact current 16-tool inventory, including get_release_feed, evidence_table and record_capture. buy_credits returns a Stripe payment link; a person pays.
+- [MCP server](https://agents.datenschaz.de/_api/mcp): Streamable HTTP. Without a valid key, tools/list exposes only four bounded execution tools and three free verification/discovery tools (module filters may narrow the list). With a valid key, discover the existing account inventory, subject to role checks. Refresh tools/list after connecting or changing credentials. buy_credits requires authorization and returns a Stripe payment link; a person pays.
 - [MCP server with OAuth sign-in](https://agents.datenschaz.de/_api/mcp-auth): same tools, for connectors that sign in with OAuth (claude.ai custom connector, ChatGPT). Discovery: /.well-known/oauth-protected-resource, /.well-known/oauth-authorization-server (PKCE S256, dynamic client registration)
 - [EOM evidence tables](https://agents.datenschaz.de/tools/evidenztabelle): MCP tool evidence_table (20 credits + 5 per row) checks every statement of an answer and returns a signed table with statuses VERIFIED/OBSERVED/INFERRED/REPORTED/SYNTHETIC/UNKNOWN plus a downloadable seal; free answer guide: [/eom-prompt.md](https://agents.datenschaz.de/eom-prompt.md) and MCP prompt eom_evidence_answer
 - [Modules & connector setup](https://agents.datenschaz.de/module): pick modules (evidence, calc, audit, approvals, payments, duediligence); MCP URL with ?modules=… lists only those tools. Cross-system audit trail via record_capture; workflow prompts payment_evidence_case, audit_trail_case, due_diligence_case
